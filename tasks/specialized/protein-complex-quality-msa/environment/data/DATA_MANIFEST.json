@@ -1,0 +1,66 @@
+{
+  "task": "protein-complex-quality-msa",
+  "hosting": "github_release",
+  "github_repo": "Tencent-Hunyuan/HyBioBench",
+  "release_tag": "data-v1.0",
+  "full_data_size": "7.01 GB",
+  "data_license": "Etalab-2.0 (MassiveFold structures and assessments); CC-BY-SA-4.0 (MSAs derived from the ColabFold UniRef30 and environmental databases)",
+  "source_urls": [
+    "https://entrepot.recherche.data.gouv.fr/dataverse/casp16mf",
+    "https://github.com/sokrypton/ColabFold"
+  ],
+  "files": [
+    {
+      "local_path": "environment/data/public_eval.tar.xz",
+      "size_bytes": 7002242392,
+      "sha256": "cbdfafb530b7872780a4e4d914f1ec9f702711cb8acf357ac58ef7b7992cfb91",
+      "parts": [
+        {
+          "asset": "protein-complex-quality-msa__public_eval.tar.xz.part00",
+          "size_bytes": 1887436800,
+          "sha256": "ee860584f8b08340c4ea98c3f501bfa801e4ab663535adf4803b1de952d8315d"
+        },
+        {
+          "asset": "protein-complex-quality-msa__public_eval.tar.xz.part01",
+          "size_bytes": 1887436800,
+          "sha256": "ab0e3a8c824ba765d8845326e825c018cf0710fe9541f0c030904074c3aa6220"
+        },
+        {
+          "asset": "protein-complex-quality-msa__public_eval.tar.xz.part02",
+          "size_bytes": 1887436800,
+          "sha256": "621f30c15b234ef11a9987d3b5efd5f784462fed481a555011c50b9ec8918124"
+        },
+        {
+          "asset": "protein-complex-quality-msa__public_eval.tar.xz.part03",
+          "size_bytes": 1339931992,
+          "sha256": "93c54ee311c382400070cafaf89ae13591ed0706f09b52d5facac5ca91bca8c3"
+        }
+      ]
+    },
+    {
+      "local_path": "environment/data/public_models.csv",
+      "size_bytes": 4707854,
+      "sha256": "7608af5405017a5304c4b55a338d4fbb738240f6ecd5b5bb800ef306e030575b",
+      "parts": [
+        {
+          "asset": "protein-complex-quality-msa__public_models.csv",
+          "size_bytes": 4707854,
+          "sha256": "7608af5405017a5304c4b55a338d4fbb738240f6ecd5b5bb800ef306e030575b"
+        }
+      ]
+    },
+    {
+      "local_path": "tests/test_labels.csv",
+      "size_bytes": 2437180,
+      "sha256": "3c8a75a48542f2d49c319a2a0382cfab6318e828c5505ac68de7596464b2a56e",
+      "parts": [
+        {
+          "asset": "protein-complex-quality-msa__test_labels.csv",
+          "size_bytes": 2437180,
+          "sha256": "3c8a75a48542f2d49c319a2a0382cfab6318e828c5505ac68de7596464b2a56e"
+        }
+      ]
+    }
+  ],
+  "note": "Complete SHA-256 manifest for GitHub Releases (Tencent-Hunyuan/HyBioBench tag data-v1.0)."
+}

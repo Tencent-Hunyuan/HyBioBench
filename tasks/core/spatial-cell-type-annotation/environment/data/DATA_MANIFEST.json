@@ -1,0 +1,13 @@
+{
+  "task": "spatial-cell-type-annotation",
+  "hosting": "build_script",
+  "github_repo": "",
+  "release_tag": "",
+  "full_data_size": "approx. 1.0 GB",
+  "data_license": "CC-BY-4.0 (Zhuang-ABCA-1/2); CC-BY-NC-4.0 (MERFISH-C57BL6J-638850, WMB-taxonomy); Allen Institute Terms of Use (Allen-CCF-2020)",
+  "source_urls": [
+    "https://alleninstitute.github.io/abc_atlas_access/intro.html"
+  ],
+  "files": [],
+  "note": "Source-built dataset: raw files are not hosted in Git or GitHub Releases; run the local build script."
+}

@@ -1,0 +1,473 @@
+{
+  "schema_version": 1,
+  "sections": [
+    {
+      "section_id": "s_016c9b19823e6f29ba6b2ef8",
+      "donor_id": "brain_C",
+      "platform": "MERFISH_550",
+      "split": "test",
+      "source_section": "C57BL6J-638850.27",
+      "expected_n_cells": 66782,
+      "n_genes": 550
+    },
+    {
+      "section_id": "s_052aa55f690c6a33d69b86dd",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.061",
+      "expected_n_cells": 38588,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_06085702e53e5b08c4b22526",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.052",
+      "expected_n_cells": 33664,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_07d9cbb8aab636fe073d7085",
+      "donor_id": "brain_B",
+      "platform": "ABCA_1122",
+      "split": "test",
+      "source_section": "Zhuang-ABCA-2.033",
+      "expected_n_cells": 46079,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_08600afec0fef68dee91f540",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.043",
+      "expected_n_cells": 21933,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_09907ece9c75501ba532f55e",
+      "donor_id": "brain_B",
+      "platform": "ABCA_1122",
+      "split": "test",
+      "source_section": "Zhuang-ABCA-2.021",
+      "expected_n_cells": 25463,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_0d6536fd24de6dceb22fcd28",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.053",
+      "expected_n_cells": 34126,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_0fa5f34bc5e38ae27a8c92c2",
+      "donor_id": "brain_C",
+      "platform": "MERFISH_550",
+      "split": "dev",
+      "source_section": "C57BL6J-638850.30",
+      "expected_n_cells": 102577,
+      "n_genes": 550
+    },
+    {
+      "section_id": "s_11338c9c5f115e26ed467630",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "dev",
+      "source_section": "Zhuang-ABCA-1.080",
+      "expected_n_cells": 51112,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_135bd496aa23ca64f08854b2",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.079",
+      "expected_n_cells": 46339,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_1ca9b65ccd622edf51efb504",
+      "donor_id": "brain_B",
+      "platform": "ABCA_1122",
+      "split": "test",
+      "source_section": "Zhuang-ABCA-2.026",
+      "expected_n_cells": 38841,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_1e6db5813760c286f77ce3e4",
+      "donor_id": "brain_B",
+      "platform": "ABCA_1122",
+      "split": "dev",
+      "source_section": "Zhuang-ABCA-2.025",
+      "expected_n_cells": 39473,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_217aa2363d2310dd1e854b63",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.093",
+      "expected_n_cells": 40207,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_33c627af6d212d7d73c98d07",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.057",
+      "expected_n_cells": 34739,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_382ccb9fee5855296b5e424b",
+      "donor_id": "brain_C",
+      "platform": "MERFISH_550",
+      "split": "test",
+      "source_section": "C57BL6J-638850.29",
+      "expected_n_cells": 91224,
+      "n_genes": 550
+    },
+    {
+      "section_id": "s_3cbfdd6298e5106568c43382",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.068",
+      "expected_n_cells": 39678,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_4380f304089d2209a41a84d1",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.063",
+      "expected_n_cells": 37773,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_4a48cd908fa5c46b94487b07",
+      "donor_id": "brain_B",
+      "platform": "ABCA_1122",
+      "split": "test",
+      "source_section": "Zhuang-ABCA-2.030",
+      "expected_n_cells": 43496,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_4bfbb38c86e314caf1e21860",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.092",
+      "expected_n_cells": 42337,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_4e0400badc2f96ba1159ca7b",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.090",
+      "expected_n_cells": 44914,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_50624f41ef01fd00ea303701",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.044",
+      "expected_n_cells": 24867,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_52bc97c6340b695bcbb7925a",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "dev",
+      "source_section": "Zhuang-ABCA-1.078",
+      "expected_n_cells": 46845,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_56859b2b068f7eada4e73f35",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.067",
+      "expected_n_cells": 39029,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_5c7dd6417ed2900078d46bab",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.042",
+      "expected_n_cells": 21853,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_64cea2a1cbe89f24fa1a803c",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.059",
+      "expected_n_cells": 35244,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_68959cb30f2167731eb42020",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.074",
+      "expected_n_cells": 40343,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_6947b4124503576cffc936ea",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.064",
+      "expected_n_cells": 43406,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_71df642b4287836f868a3aa1",
+      "donor_id": "brain_B",
+      "platform": "ABCA_1122",
+      "split": "test",
+      "source_section": "Zhuang-ABCA-2.020",
+      "expected_n_cells": 22772,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_78e08931ad34f63fe0a2c632",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.050",
+      "expected_n_cells": 32041,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_7b4c91b85b8f6160837865fa",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.047",
+      "expected_n_cells": 28939,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_7ea899bf030ad3f3b786283f",
+      "donor_id": "brain_C",
+      "platform": "MERFISH_550",
+      "split": "dev",
+      "source_section": "C57BL6J-638850.26",
+      "expected_n_cells": 87802,
+      "n_genes": 550
+    },
+    {
+      "section_id": "s_80ebb6a68ffe9205129b70e8",
+      "donor_id": "brain_B",
+      "platform": "ABCA_1122",
+      "split": "test",
+      "source_section": "Zhuang-ABCA-2.019",
+      "expected_n_cells": 21881,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_848e08b31119279c92a40fe2",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.058",
+      "expected_n_cells": 35967,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_856f3c2c04f1523193ddeefa",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.040",
+      "expected_n_cells": 18810,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_87901349c9cb6bc263386683",
+      "donor_id": "brain_B",
+      "platform": "ABCA_1122",
+      "split": "test",
+      "source_section": "Zhuang-ABCA-2.028",
+      "expected_n_cells": 42440,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_8c3d3d185beeb24ef5b1f881",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.088",
+      "expected_n_cells": 43541,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_8ef33824427e5b87b6486040",
+      "donor_id": "brain_C",
+      "platform": "MERFISH_550",
+      "split": "test",
+      "source_section": "C57BL6J-638850.28",
+      "expected_n_cells": 87724,
+      "n_genes": 550
+    },
+    {
+      "section_id": "s_96211bf9cbad5dcbcb8a5daa",
+      "donor_id": "brain_C",
+      "platform": "MERFISH_550",
+      "split": "test",
+      "source_section": "C57BL6J-638850.25",
+      "expected_n_cells": 81711,
+      "n_genes": 550
+    },
+    {
+      "section_id": "s_99b92dcff760659576d397bf",
+      "donor_id": "brain_B",
+      "platform": "ABCA_1122",
+      "split": "test",
+      "source_section": "Zhuang-ABCA-2.036",
+      "expected_n_cells": 48221,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_9cda3cfdee0e4276fa7aa3df",
+      "donor_id": "brain_B",
+      "platform": "ABCA_1122",
+      "split": "test",
+      "source_section": "Zhuang-ABCA-2.031",
+      "expected_n_cells": 45431,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_9ef5eccf825c484e86a5cbfb",
+      "donor_id": "brain_B",
+      "platform": "ABCA_1122",
+      "split": "test",
+      "source_section": "Zhuang-ABCA-2.034",
+      "expected_n_cells": 49115,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_a338e1eaec69474c8ab9217b",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.054",
+      "expected_n_cells": 35082,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_bb55423eba959e5d6bb9e78e",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.071",
+      "expected_n_cells": 47083,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_bf71e3463ec59943a21ac323",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.070",
+      "expected_n_cells": 37731,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_c4cc836e5644a2f6fa653197",
+      "donor_id": "brain_B",
+      "platform": "ABCA_1122",
+      "split": "test",
+      "source_section": "Zhuang-ABCA-2.023",
+      "expected_n_cells": 34120,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_c68b9ceed49f19b851db304b",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.077",
+      "expected_n_cells": 45243,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_dbad00ae9ec3e368aad3662f",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.066",
+      "expected_n_cells": 37901,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_e478d854d662b486a1693fe9",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.062",
+      "expected_n_cells": 41463,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_e9309556648a0c93346aa753",
+      "donor_id": "brain_B",
+      "platform": "ABCA_1122",
+      "split": "dev",
+      "source_section": "Zhuang-ABCA-2.039",
+      "expected_n_cells": 51545,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_e9af7989453e71c11fc459c0",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.046",
+      "expected_n_cells": 29627,
+      "n_genes": 1122
+    },
+    {
+      "section_id": "s_ef7e0565255b0ecc4e38e980",
+      "donor_id": "brain_C",
+      "platform": "MERFISH_550",
+      "split": "test",
+      "source_section": "C57BL6J-638850.38",
+      "expected_n_cells": 129959,
+      "n_genes": 550
+    },
+    {
+      "section_id": "s_f0c28db8147b7626e05d68d5",
+      "donor_id": "brain_A",
+      "platform": "ABCA_1122",
+      "split": "train",
+      "source_section": "Zhuang-ABCA-1.060",
+      "expected_n_cells": 38075,
+      "n_genes": 1122
+    }
+  ]
+}

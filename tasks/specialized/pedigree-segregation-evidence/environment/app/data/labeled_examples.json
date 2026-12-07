@@ -1,0 +1,375 @@
+{
+  "schema_version": "1.0",
+  "task": "pedigree-segregation",
+  "cases": [
+    {
+      "case_id": "case-a0b2370aefe2dd29",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Strong"
+        }
+      }
+    },
+    {
+      "case_id": "case-a5a6e592a8372710",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Strong"
+        }
+      }
+    },
+    {
+      "case_id": "case-58b0f88a3dae6884",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      }
+    },
+    {
+      "case_id": "case-03066ed0650518e9",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      }
+    },
+    {
+      "case_id": "case-ce1b89a64b411078",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      }
+    },
+    {
+      "case_id": "case-c86733edec2bae59",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      }
+    },
+    {
+      "case_id": "case-994ae76954c66c02",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      }
+    },
+    {
+      "case_id": "case-9b0977010ddd7eec",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      }
+    },
+    {
+      "case_id": "case-89563bf96b1203d7",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      }
+    },
+    {
+      "case_id": "case-ade827e302d6d9f5",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      }
+    },
+    {
+      "case_id": "case-d7cffbcc3be4d467",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      }
+    },
+    {
+      "case_id": "case-7b3218e0f5970423",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      }
+    },
+    {
+      "case_id": "case-52fcb9f6823f9caf",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      }
+    },
+    {
+      "case_id": "case-6ef7798ccd83991c",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      }
+    },
+    {
+      "case_id": "case-1866a4513f67a6d3",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      }
+    },
+    {
+      "case_id": "case-1248abd0b73248a8",
+      "expected": {
+        "BS4": {
+          "status": "met",
+          "strength": "Strong"
+        }
+      }
+    },
+    {
+      "case_id": "case-9cee497a27d99a7c",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Strong"
+        }
+      }
+    },
+    {
+      "case_id": "case-5d735e49bce389ec",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      }
+    },
+    {
+      "case_id": "case-49a17e8d6c5c9e5d",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      }
+    },
+    {
+      "case_id": "case-7b302b92cf3982a2",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      }
+    },
+    {
+      "case_id": "case-8396d9e6abd85943",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      }
+    },
+    {
+      "case_id": "case-0d04300758df27ba",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Strong"
+        }
+      }
+    },
+    {
+      "case_id": "case-0c030e58639eb466",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      }
+    },
+    {
+      "case_id": "case-4c39c1f243af03f8",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      }
+    },
+    {
+      "case_id": "case-99a7bdb5a103f881",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      }
+    },
+    {
+      "case_id": "case-86a862972373c912",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      }
+    },
+    {
+      "case_id": "case-3e0cc5549515a3ae",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      }
+    },
+    {
+      "case_id": "case-78610bd8eabc667f",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      }
+    },
+    {
+      "case_id": "case-b0deb7919d7f923e",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      }
+    },
+    {
+      "case_id": "case-cd0f97e3585aa6ee",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      }
+    },
+    {
+      "case_id": "case-a2eb8dc4a0770541",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      }
+    },
+    {
+      "case_id": "case-6311862075542ebc",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      }
+    },
+    {
+      "case_id": "case-c6578d515f523eca",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      }
+    },
+    {
+      "case_id": "case-6ef570eec03cc855",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      }
+    },
+    {
+      "case_id": "case-d7c4292b2aebb8d3",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      }
+    },
+    {
+      "case_id": "case-da4642620ab96783",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      }
+    },
+    {
+      "case_id": "case-330d3da6db843c6c",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      }
+    },
+    {
+      "case_id": "case-4e0e13a637da02bf",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      }
+    },
+    {
+      "case_id": "case-cdee2bbddfd8fcde",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Strong"
+        }
+      }
+    },
+    {
+      "case_id": "case-fa36f5d6bd841b65",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Strong"
+        }
+      }
+    },
+    {
+      "case_id": "case-9a34d33971a009ee",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Strong"
+        }
+      }
+    }
+  ]
+}

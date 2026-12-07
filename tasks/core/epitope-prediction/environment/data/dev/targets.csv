@@ -1,0 +1,11 @@
+target_id,antigen_id,structure_path,antigen_chain,antibody_path,antibody_format,heavy_chain,light_chain
+pair_05111cd8d38aabb1,ag_c16cb5ed2dbd824b,antigens/ag_c16cb5ed2dbd824b.pdb,G,antibodies/pair_05111cd8d38aabb1.pdb,Fab,H,L
+pair_0837715fe7c9c8f3,ag_19916695f0fea271,antigens/ag_19916695f0fea271.pdb,C,antibodies/pair_0837715fe7c9c8f3.pdb,Fab,H,L
+pair_2581a3a7aed37085,ag_adef12bbc6736c04,antigens/ag_adef12bbc6736c04.pdb,F,antibodies/pair_2581a3a7aed37085.pdb,Fab,H,L
+pair_259d614b2e585e26,ag_e92bf108e2abfa0f,antigens/ag_e92bf108e2abfa0f.pdb,B,antibodies/pair_259d614b2e585e26.pdb,VHH,H,
+pair_3ed3e2aa5990377f,ag_2fac5efed7392d6e,antigens/ag_2fac5efed7392d6e.pdb,E,antibodies/pair_3ed3e2aa5990377f.pdb,VHH,H,
+pair_3f617e41d9444104,ag_19916695f0fea271,antigens/ag_19916695f0fea271.pdb,C,antibodies/pair_3f617e41d9444104.pdb,VHH,H,
+pair_8c2eb7f3c1561bd2,ag_adef12bbc6736c04,antigens/ag_adef12bbc6736c04.pdb,F,antibodies/pair_8c2eb7f3c1561bd2.pdb,Fab,H,L
+pair_9f5932d778d9c957,ag_52fafa497c1e7c39,antigens/ag_52fafa497c1e7c39.pdb,B,antibodies/pair_9f5932d778d9c957.pdb,Fab,H,L
+pair_b606ece5d61fe8b3,ag_e92bf108e2abfa0f,antigens/ag_e92bf108e2abfa0f.pdb,B,antibodies/pair_b606ece5d61fe8b3.pdb,VHH,H,
+pair_c5937f8c058bf6df,ag_4ade6a8d7d09f0fa,antigens/ag_4ade6a8d7d09f0fa.pdb,A,antibodies/pair_c5937f8c058bf6df.pdb,Fab,H,L

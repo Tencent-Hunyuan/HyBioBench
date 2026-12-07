@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "targets": {
+    "pair_05111cd8d38aabb1": [
+      {
+        "epitope_id": "ep_1",
+        "residue_indices": [
+          3,
+          4,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75
+        ]
+      }
+    ],
+    "pair_0837715fe7c9c8f3": [
+      {
+        "epitope_id": "ep_1",
+        "residue_indices": [
+          42,
+          43,
+          44,
+          45,
+          90
+        ]
+      }
+    ],
+    "pair_2581a3a7aed37085": [
+      {
+        "epitope_id": "ep_1",
+        "residue_indices": [
+          108,
+          109,
+          111,
+          112
+        ]
+      }
+    ],
+    "pair_259d614b2e585e26": [
+      {
+        "epitope_id": "ep_1",
+        "residue_indices": [
+          41,
+          43,
+          44,
+          45,
+          78,
+          93
+        ]
+      }
+    ],
+    "pair_3ed3e2aa5990377f": [
+      {
+        "epitope_id": "ep_1",
+        "residue_indices": [
+          25,
+          26,
+          29,
+          59,
+          87,
+          88,
+          89,
+          90,
+          91
+        ]
+      }
+    ],
+    "pair_3f617e41d9444104": [
+      {
+        "epitope_id": "ep_1",
+        "residue_indices": [
+          42,
+          43,
+          44,
+          77,
+          92
+        ]
+      }
+    ],
+    "pair_8c2eb7f3c1561bd2": [
+      {
+        "epitope_id": "ep_1",
+        "residue_indices": [
+          42,
+          45,
+          49,
+          52,
+          53,
+          56
+        ]
+      }
+    ],
+    "pair_9f5932d778d9c957": [
+      {
+        "epitope_id": "ep_1",
+        "residue_indices": [
+          3,
+          64,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    ],
+    "pair_b606ece5d61fe8b3": [
+      {
+        "epitope_id": "ep_1",
+        "residue_indices": [
+          41,
+          43,
+          44,
+          45,
+          78,
+          93
+        ]
+      }
+    ],
+    "pair_c5937f8c058bf6df": [
+      {
+        "epitope_id": "ep_1",
+        "residue_indices": [
+          7,
+          12,
+          13,
+          19,
+          38,
+          122,
+          123
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+assay_id,gene_id,pdb_file,assay_readout_kind,seq_len,n_variants
+assay_01,pgx_gene_01,pgx_gene_01,catalytic_activity,490,6142
+assay_02,pgx_gene_01,pgx_gene_01,protein_abundance,490,6370
+assay_03,pgx_gene_02,pgx_gene_02,catalytic_activity,163,697
+assay_04,pgx_gene_02,pgx_gene_02,protein_abundance,163,2695
+assay_05,pgx_gene_03,pgx_gene_03,protein_abundance,164,2844
+assay_06,pgx_gene_04,pgx_gene_04,catalytic_activity,413,7800
+assay_07,pgx_gene_05,pgx_gene_05,catalytic_activity,888,16853
+assay_08,pgx_gene_06,pgx_gene_06,catalytic_activity,551,7217
+assay_09,pgx_gene_07,pgx_gene_07,catalytic_activity,553,10094
+assay_10,pgx_gene_07,pgx_gene_07,protein_abundance,553,9803
+assay_11,pgx_gene_08,pgx_gene_08,catalytic_activity,465,8570
+assay_12,pgx_gene_08,pgx_gene_08,protein_abundance,465,8396
+assay_13,pgx_gene_09,pgx_gene_09,protein_abundance,245,3648
+assay_14,pgx_gene_10,pgx_gene_10,catalytic_activity,630,11576
+assay_15,pgx_gene_11,pgx_gene_11,catalytic_activity,656,12464

@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "profile": "pedigree-segregation-v0",
+  "metric": "macro_f1",
+  "metrics": ["macro_f1", "joint_accuracy", "balanced_accuracy", "macro_precision", "macro_recall", "count_score"],
+  "thresholds": {},
+  "score_unannotated_criteria": false,
+  "score_counts": false,
+  "max_answers_bytes": 8388608,
+  "max_review_bytes": 33554432
+}

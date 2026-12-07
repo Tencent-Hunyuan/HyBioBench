@@ -1,0 +1,13 @@
+{
+  "task": "mfass-splice-disruption-prediction",
+  "hosting": "build_script",
+  "github_repo": "",
+  "release_tag": "",
+  "full_data_size": "6.6 MB",
+  "data_license": "KosuriLab/MFASS repository (no explicit OSI/CC license declared)",
+  "source_urls": [
+    "https://github.com/KosuriLab/MFASS"
+  ],
+  "files": [],
+  "note": "Source-built dataset: raw files are not hosted in Git or GitHub Releases; run the local build script."
+}

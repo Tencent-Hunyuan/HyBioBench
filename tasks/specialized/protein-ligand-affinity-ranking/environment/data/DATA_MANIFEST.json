@@ -1,0 +1,13 @@
+{
+  "task": "protein-ligand-affinity-ranking",
+  "hosting": "build_script",
+  "github_repo": "",
+  "release_tag": "",
+  "full_data_size": "320 MB",
+  "data_license": "PDBbind+ terms of use (raw and derived data may not be redistributed)",
+  "source_urls": [
+    "https://www.pdbbind-plus.org.cn/casf"
+  ],
+  "files": [],
+  "note": "Source-built dataset: raw files are not hosted in Git or GitHub Releases; run the local build script."
+}

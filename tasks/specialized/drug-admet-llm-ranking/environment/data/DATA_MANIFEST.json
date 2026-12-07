@@ -1,0 +1,14 @@
+{
+  "task": "drug-admet-llm-ranking",
+  "hosting": "build_script",
+  "github_repo": "",
+  "release_tag": "",
+  "full_data_size": "2.3 MB",
+  "data_license": "CC-BY-4.0 per TDC dataset pages (original-source license listed as Not Specified for AMES, BBB_Martins and Clearance_Microsome_AZ); Harvard Dataverse deposit doi:10.7910/DVN/21LKWG: CC0-1.0",
+  "source_urls": [
+    "https://tdcommons.ai/benchmark/admet_group/overview/",
+    "https://doi.org/10.7910/DVN/21LKWG"
+  ],
+  "files": [],
+  "note": "Source-built dataset: raw files are not hosted in Git or GitHub Releases; run the local build script."
+}

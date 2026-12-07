@@ -1,0 +1,63 @@
+{
+  "endpoints": {
+    "ames": {
+      "baseline_definition": "fixed RDKit2D(200)+LightGBM fitted on all public training rows",
+      "baseline_metric": 0.8572871996710334,
+      "direction": "higher",
+      "metric": "auroc",
+      "task_type": "classification",
+      "test_rows": 1457
+    },
+    "bbb_martins": {
+      "baseline_definition": "fixed RDKit2D(200)+LightGBM fitted on all public training rows",
+      "baseline_metric": 0.9043151969981239,
+      "direction": "higher",
+      "metric": "auroc",
+      "task_type": "classification",
+      "test_rows": 406
+    },
+    "clearance_microsome_az": {
+      "baseline_definition": "fixed RDKit2D(200)+LightGBM fitted on all public training rows",
+      "baseline_metric": 0.606509289845905,
+      "direction": "higher",
+      "metric": "spearman",
+      "task_type": "regression",
+      "test_rows": 221
+    },
+    "cyp2c9_veith": {
+      "baseline_definition": "fixed RDKit2D(200)+LightGBM fitted on all public training rows",
+      "baseline_metric": 0.7678175456124567,
+      "direction": "higher",
+      "metric": "average_precision",
+      "task_type": "classification",
+      "test_rows": 2419
+    },
+    "solubility_aqsoldb": {
+      "baseline_definition": "fixed RDKit2D(200)+LightGBM fitted on all public training rows",
+      "baseline_metric": 0.7454430964568102,
+      "direction": "lower",
+      "metric": "mae",
+      "task_type": "regression",
+      "test_rows": 1997
+    }
+  },
+  "score_name": "mean_signed_skill",
+  "aggregation": "unweighted mean of five endpoint signed_skill values, without clipping",
+  "normalization": {
+    "mae": "(baseline_metric - raw_metric) / baseline_metric",
+    "higher_is_better": "(raw_metric - baseline_metric) / (1 - baseline_metric)"
+  },
+  "score_range": {"min": null, "max": 1.0},
+  "baseline_seed": 1729,
+  "baseline_metric_source": "stored metrics are reference values; grading.py independently refits the fixed baseline on public training rows",
+  "pass_gate": null,
+  "release_status": "draft_unfrozen",
+  "schema_version": "1.1",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}

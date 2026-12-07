@@ -1,0 +1,696 @@
+{
+  "schema_version": 2,
+  "description": "Benchmark split and opaque-ID assignment keyed by public 4-character RCSB PDB IDs.",
+  "native_cutoff_A": 2.0,
+  "splits": {
+    "train": 25,
+    "dev": 17,
+    "test": 15
+  },
+  "targets": [
+    {
+      "target_id": "T_07160693e0d9",
+      "cluster_id": "C_0c23d1ca3a65",
+      "split": "dev",
+      "ligands": {
+        "2c3i": "L_30ecb7454771",
+        "3bgz": "L_143820361537",
+        "3jya": "L_383704a5e8c7",
+        "4k18": "L_128e9849cecc",
+        "5dwr": "L_7cf3677cc3b5"
+      }
+    },
+    {
+      "target_id": "T_0a72d2a65227",
+      "cluster_id": "C_814cd8790d1f",
+      "split": "test",
+      "ligands": {
+        "1a30": "L_38920fdf7bc0",
+        "1eby": "L_4c673e2154ad",
+        "1g2k": "L_3060946fe4ff",
+        "2qnq": "L_00199638fb35",
+        "3o9i": "L_6362e8f38c51"
+      }
+    },
+    {
+      "target_id": "T_0cc6272b53a4",
+      "cluster_id": "C_b858c5f0aa23",
+      "split": "train",
+      "ligands": {
+        "3ui7": "L_e4b982a09ee8",
+        "3uuo": "L_36ab3d6d4922",
+        "4llx": "L_c6d06e6e068b",
+        "5c28": "L_6c33fb862cda",
+        "5c2h": "L_b56c5a708377"
+      }
+    },
+    {
+      "target_id": "T_0f27d5562bfa",
+      "cluster_id": "C_21e5924d4cbf",
+      "split": "dev",
+      "ligands": {
+        "3nq9": "L_05754d092f65",
+        "3ueu": "L_491cfaf84810",
+        "3uev": "L_fdaec98bb9fb",
+        "3uew": "L_3c1df71fdd77",
+        "3uex": "L_ff632194b176"
+      }
+    },
+    {
+      "target_id": "T_1413f1e2b441",
+      "cluster_id": "C_46af90e452a8",
+      "split": "test",
+      "ligands": {
+        "3p5o": "L_2f5763dabb55",
+        "3u5j": "L_f3f80a8d0a81",
+        "4lzs": "L_e47a3ac6d945",
+        "4ogj": "L_1aa4396697d4",
+        "4wiv": "L_6f029b9dc5fa"
+      }
+    },
+    {
+      "target_id": "T_1562451163b3",
+      "cluster_id": "C_23afd0a5b354",
+      "split": "dev",
+      "ligands": {
+        "1nvq": "L_62015780c65f",
+        "2br1": "L_5bed604d78b3",
+        "2brb": "L_c09bf4746d29",
+        "3jvr": "L_29fb74ccdc7d",
+        "3jvs": "L_2a81087429d4"
+      }
+    },
+    {
+      "target_id": "T_1674519aabec",
+      "cluster_id": "C_ded8b38f54f3",
+      "split": "train",
+      "ligands": {
+        "3qqs": "L_a368e902f51c",
+        "3r88": "L_8a5567c675a3",
+        "3twp": "L_bf08de99b6b4",
+        "4gkm": "L_df10c5fe5e9b",
+        "4owm": "L_412143a79a9e"
+      }
+    },
+    {
+      "target_id": "T_18b2ee11e992",
+      "cluster_id": "C_c31667d3ceae",
+      "split": "test",
+      "ligands": {
+        "2weg": "L_75c7a7f3bdcd",
+        "3dd0": "L_5938687fa1f7",
+        "3kwa": "L_25eb04a4cb4b",
+        "3ryj": "L_b4e293c1d944",
+        "4jsz": "L_33a06a9e7fb8"
+      }
+    },
+    {
+      "target_id": "T_1e0ecdca2a59",
+      "cluster_id": "C_29e0dda568ae",
+      "split": "test",
+      "ligands": {
+        "1bzc": "L_219bf50bb9c4",
+        "2hb1": "L_5509a89a0682",
+        "2qbp": "L_15b65ebbae3b",
+        "2qbq": "L_69b02d06ef13",
+        "2qbr": "L_7985cfea245b"
+      }
+    },
+    {
+      "target_id": "T_2120cee55fe9",
+      "cluster_id": "C_54de1d08ae36",
+      "split": "dev",
+      "ligands": {
+        "2v00": "L_9f6a1c3e135b",
+        "3prs": "L_73e55cad6839",
+        "3pww": "L_60beb42df90f",
+        "3uri": "L_d823676d0cc2",
+        "3wz8": "L_b6e731dd0b12"
+      }
+    },
+    {
+      "target_id": "T_213b685f71ae",
+      "cluster_id": "C_29c3a93b1262",
+      "split": "train",
+      "ligands": {
+        "2wvt": "L_2d21e3165477",
+        "2xii": "L_2a4e6475d8c9",
+        "4j28": "L_77b998b7ccb3",
+        "4jfs": "L_ef9b7905a4c2",
+        "4pcs": "L_b686fdff96de"
+      }
+    },
+    {
+      "target_id": "T_24ade931a56f",
+      "cluster_id": "C_2a8f1400daff",
+      "split": "test",
+      "ligands": {
+        "2fxs": "L_212a405d7c75",
+        "2iwx": "L_ac2a86e026a2",
+        "2vw5": "L_f0cf02cc98c3",
+        "2wer": "L_5d032b53b66b",
+        "2yge": "L_f1ef19cfa14b"
+      }
+    },
+    {
+      "target_id": "T_26414df62868",
+      "cluster_id": "C_6bae1c410a75",
+      "split": "test",
+      "ligands": {
+        "2zcq": "L_a3fe1a80e15b",
+        "2zcr": "L_16a445fc52b2",
+        "2zy1": "L_534219c0c694",
+        "3acw": "L_cc896be9e24d",
+        "4ea2": "L_0be29216048a"
+      }
+    },
+    {
+      "target_id": "T_2c44d00f1436",
+      "cluster_id": "C_cb97720e10a3",
+      "split": "test",
+      "ligands": {
+        "3f3a": "L_475a0518522a",
+        "3f3c": "L_0ae2f65f99f4",
+        "3f3d": "L_20c1656f91f2",
+        "3f3e": "L_834e78ba0eba",
+        "4mme": "L_efe900bbec68"
+      }
+    },
+    {
+      "target_id": "T_3056a05552be",
+      "cluster_id": "C_2c2717d0da09",
+      "split": "train",
+      "ligands": {
+        "4e6q": "L_f4526af592b1",
+        "4f09": "L_c47b72c69220",
+        "4gfm": "L_74336422f535",
+        "4hge": "L_1b57e9035333",
+        "4jia": "L_8d143e072e8f"
+      }
+    },
+    {
+      "target_id": "T_3500b489cb10",
+      "cluster_id": "C_1353321abb7c",
+      "split": "test",
+      "ligands": {
+        "3cj4": "L_7ea4169e56fa",
+        "3gnw": "L_bbb776a97bf3",
+        "4eo8": "L_178e6e26bb8e",
+        "4ih5": "L_4bccfdb78f08",
+        "4ih7": "L_573f28722816"
+      }
+    },
+    {
+      "target_id": "T_36f2a871dff9",
+      "cluster_id": "C_5d09ebcd3466",
+      "split": "test",
+      "ligands": {
+        "1q8t": "L_fe3801850d6b",
+        "1q8u": "L_1dcb13030a49",
+        "1ydr": "L_c866746e8b6c",
+        "1ydt": "L_a2ddbc334ecb",
+        "3ag9": "L_33beb84bcf3a"
+      }
+    },
+    {
+      "target_id": "T_3a3119e3ecbf",
+      "cluster_id": "C_afe273a6ca1b",
+      "split": "dev",
+      "ligands": {
+        "4agn": "L_ca5577aec0a7",
+        "4agp": "L_1e210cf8634c",
+        "4agq": "L_0079b7877eab",
+        "5a7b": "L_724d8b32c3f6",
+        "5aba": "L_b714a2ccdcfb"
+      }
+    },
+    {
+      "target_id": "T_3e6009906d54",
+      "cluster_id": "C_5a245dfe053e",
+      "split": "dev",
+      "ligands": {
+        "3kr8": "L_eeec339e639d",
+        "4j21": "L_0fbec279a4cc",
+        "4j3l": "L_79c945ac1d47",
+        "4kzq": "L_0ff8fd55aaac",
+        "4kzu": "L_667f50d6a7da"
+      }
+    },
+    {
+      "target_id": "T_529863fe5590",
+      "cluster_id": "C_793f09d69352",
+      "split": "train",
+      "ligands": {
+        "2p4y": "L_d3293514327c",
+        "2yfe": "L_4edabdb8f021",
+        "3b1m": "L_285673f921c2",
+        "3fur": "L_5860f887faca",
+        "3u9q": "L_800b77355773"
+      }
+    },
+    {
+      "target_id": "T_5397c78e175d",
+      "cluster_id": "C_747c38ddeadd",
+      "split": "dev",
+      "ligands": {
+        "2vkm": "L_5b28d54da01e",
+        "3rsx": "L_3ea37d9f9bb7",
+        "3udh": "L_cba44302a5f3",
+        "4djv": "L_3951de1f8ac3",
+        "4gid": "L_30589ba3c721"
+      }
+    },
+    {
+      "target_id": "T_564bcdee32a2",
+      "cluster_id": "C_16517e262638",
+      "split": "test",
+      "ligands": {
+        "3ao4": "L_28e583df8340",
+        "3zso": "L_debc1931c120",
+        "3zsx": "L_647684fa9c0c",
+        "3zt2": "L_3b79568176a8",
+        "4cig": "L_bd51ace9300d"
+      }
+    },
+    {
+      "target_id": "T_5a87e99ed6ae",
+      "cluster_id": "C_1edb03e12da4",
+      "split": "dev",
+      "ligands": {
+        "1lpg": "L_15a7f35032d8",
+        "1mq6": "L_9874dca0574d",
+        "1z6e": "L_4a0dbe034aeb",
+        "2xbv": "L_20199e92fa7d",
+        "2y5h": "L_73f8b92a4910"
+      }
+    },
+    {
+      "target_id": "T_5db195ccb6a0",
+      "cluster_id": "C_b45c260729a7",
+      "split": "test",
+      "ligands": {
+        "2wtv": "L_acf78f413da0",
+        "3e5a": "L_3a5de6f263cc",
+        "3myg": "L_c0a67526c9db",
+        "3uo4": "L_4331595ebc05",
+        "3up2": "L_cf845ec02e66"
+      }
+    },
+    {
+      "target_id": "T_5e4c42756822",
+      "cluster_id": "C_6f0af57cdb4e",
+      "split": "dev",
+      "ligands": {
+        "1r5y": "L_794e5b9652ef",
+        "1s38": "L_947108d7c8c0",
+        "3gc5": "L_bcd82e9c4631",
+        "3ge7": "L_7e4a8fefbacd",
+        "3rr4": "L_495b63da94ff"
+      }
+    },
+    {
+      "target_id": "T_6273417ae7fb",
+      "cluster_id": "C_d5deff15ba13",
+      "split": "train",
+      "ligands": {
+        "1e66": "L_20b9b7d04b52",
+        "1gpk": "L_f23af0634524",
+        "1gpn": "L_9377442173b3",
+        "1h22": "L_3985ac6c785b",
+        "1h23": "L_afa977f38f49"
+      }
+    },
+    {
+      "target_id": "T_68893005a706",
+      "cluster_id": "C_1edb03e12da4",
+      "split": "dev",
+      "ligands": {
+        "4cr9": "L_fdfeb020b4ba",
+        "4cra": "L_f1373063e23a",
+        "4crc": "L_08bd9d8af904",
+        "4ty7": "L_a91d3413316f",
+        "4x6p": "L_db33b0600d3b"
+      }
+    },
+    {
+      "target_id": "T_6be17e114e68",
+      "cluster_id": "C_2c2717d0da09",
+      "split": "train",
+      "ligands": {
+        "2v7a": "L_ac1ba596cbbe",
+        "3k5v": "L_931972bd6a37",
+        "3mss": "L_5925abe1ca55",
+        "3pyy": "L_ff50bc707e41",
+        "4twp": "L_8653cd835778"
+      }
+    },
+    {
+      "target_id": "T_6edeba89e31d",
+      "cluster_id": "C_ee35ec7e213d",
+      "split": "train",
+      "ligands": {
+        "1ps3": "L_87ec82dad535",
+        "3d4z": "L_2c3d2c74cb94",
+        "3dx1": "L_8cbcce433885",
+        "3dx2": "L_5345dc3b7dbb",
+        "3ejr": "L_9357eb79213b"
+      }
+    },
+    {
+      "target_id": "T_7c3c335b53e5",
+      "cluster_id": "C_4141ab5d5ff8",
+      "split": "train",
+      "ligands": {
+        "2cbv": "L_08de95f5f557",
+        "2cet": "L_e639c46207bd",
+        "2j78": "L_29636b805353",
+        "2j7h": "L_834e3a320c09",
+        "2wbg": "L_2ab644d0f18f"
+      }
+    },
+    {
+      "target_id": "T_83ffe1f0859d",
+      "cluster_id": "C_6a022082ec15",
+      "split": "train",
+      "ligands": {
+        "3nw9": "L_f099b12d678c",
+        "3oe4": "L_5119c4fd7a77",
+        "3oe5": "L_40b30cec9903",
+        "3ozs": "L_b5d8065c96f3",
+        "3ozt": "L_8cb84b0f9028"
+      }
+    },
+    {
+      "target_id": "T_8a97a59b03d7",
+      "cluster_id": "C_2c2717d0da09",
+      "split": "train",
+      "ligands": {
+        "4e5w": "L_c50acf626d82",
+        "4ivb": "L_330b8c252dcd",
+        "4ivc": "L_685f95855c32",
+        "4ivd": "L_6db3760f9117",
+        "4k77": "L_880944f4e9cd"
+      }
+    },
+    {
+      "target_id": "T_8de46b820fe4",
+      "cluster_id": "C_00bb5600dcfa",
+      "split": "dev",
+      "ligands": {
+        "3u8k": "L_f19c94c50d6b",
+        "3u8n": "L_c6ead4a3c06a",
+        "3wtj": "L_ce5bf22521a5",
+        "3zdg": "L_e31fe905ff75",
+        "4qac": "L_c9df05242be5"
+      }
+    },
+    {
+      "target_id": "T_90634e6752c1",
+      "cluster_id": "C_bd472b740640",
+      "split": "train",
+      "ligands": {
+        "1pxn": "L_85f6e2cde537",
+        "2fvd": "L_e98e826035df",
+        "2xnb": "L_e4ee17f795d9",
+        "3pxf": "L_8a47f4a6a408",
+        "4eor": "L_1a931efc54fb"
+      }
+    },
+    {
+      "target_id": "T_9178625e5555",
+      "cluster_id": "C_2a8f1400daff",
+      "split": "test",
+      "ligands": {
+        "1yc1": "L_c8b8872cb62d",
+        "2xdl": "L_245928c3161c",
+        "2yki": "L_1e7f04149112",
+        "3b27": "L_e55a752b2fe6",
+        "3rlr": "L_b7d9b416cff9"
+      }
+    },
+    {
+      "target_id": "T_95e3b5d45d27",
+      "cluster_id": "C_1edb03e12da4",
+      "split": "dev",
+      "ligands": {
+        "1c5z": "L_8b1ecd7cbf52",
+        "1o5b": "L_b03c6773b421",
+        "1owh": "L_a7045793637e",
+        "1sqa": "L_4b1d2a8446a5",
+        "3kgp": "L_279267f9f430"
+      }
+    },
+    {
+      "target_id": "T_993630cf43ac",
+      "cluster_id": "C_2c2717d0da09",
+      "split": "train",
+      "ligands": {
+        "3qgy": "L_df2330d74252",
+        "4m0y": "L_adf287fd99ac",
+        "4m0z": "L_b31db21250ca",
+        "4qd6": "L_df9b1b274687",
+        "4rfm": "L_c494b9602ca1"
+      }
+    },
+    {
+      "target_id": "T_9aa849b4fa90",
+      "cluster_id": "C_1edb03e12da4",
+      "split": "dev",
+      "ligands": {
+        "1k1i": "L_a27dc4fc4fea",
+        "1o3f": "L_fb6cb547b182",
+        "1uto": "L_385f22e74768",
+        "3gy4": "L_32a01fa3e966",
+        "4abg": "L_28ae1dd2fe71"
+      }
+    },
+    {
+      "target_id": "T_9cb9327bd25b",
+      "cluster_id": "C_b8bd6278a00c",
+      "split": "train",
+      "ligands": {
+        "4bkt": "L_b3eb68c4ce83",
+        "4w9c": "L_8e71e0d07c56",
+        "4w9h": "L_4879fe2d7a6f",
+        "4w9i": "L_6135a732987b",
+        "4w9l": "L_1d1eeb6bdad5"
+      }
+    },
+    {
+      "target_id": "T_9e6c859c2fba",
+      "cluster_id": "C_e87b4bcdcafb",
+      "split": "train",
+      "ligands": {
+        "1o0h": "L_6761fedb3279",
+        "1u1b": "L_5668c1bc8189",
+        "1w4o": "L_3b653d281b70",
+        "3d6q": "L_2de96e9ac128",
+        "3dxg": "L_ec5ebe946de7"
+      }
+    },
+    {
+      "target_id": "T_a0876f4be6e8",
+      "cluster_id": "C_38b1eac154a3",
+      "split": "test",
+      "ligands": {
+        "1nc1": "L_523789be8404",
+        "1nc3": "L_8878d488568f",
+        "1y6r": "L_930d3513fd75",
+        "4f2w": "L_845b7226f45c",
+        "4f3c": "L_90fa42e1fb9b"
+      }
+    },
+    {
+      "target_id": "T_a24586a403fd",
+      "cluster_id": "C_8be75d3c5f5f",
+      "split": "dev",
+      "ligands": {
+        "3ehy": "L_2e92a77eef5a",
+        "3lka": "L_1c695b56fa9f",
+        "3nx7": "L_141ef59348f5",
+        "3tsk": "L_ec97a9395f71",
+        "4gr0": "L_29fcbac5966a"
+      }
+    },
+    {
+      "target_id": "T_a52db80a40b6",
+      "cluster_id": "C_39edf9c6cbfc",
+      "split": "train",
+      "ligands": {
+        "1p1n": "L_483f59675f13",
+        "1p1q": "L_deed7dcfa85a",
+        "1syi": "L_ae550f1521d0",
+        "2al5": "L_fe4fa8bf84af",
+        "4u4s": "L_b2838290bb18"
+      }
+    },
+    {
+      "target_id": "T_b49f989da94a",
+      "cluster_id": "C_d25467fa163a",
+      "split": "train",
+      "ligands": {
+        "1z95": "L_fffe22f50c94",
+        "3b5r": "L_d7a76efc4b2b",
+        "3b65": "L_82491712f9de",
+        "3b68": "L_1d13bd0cbcb8",
+        "3g0w": "L_be7ae11458ac"
+      }
+    },
+    {
+      "target_id": "T_be6f7ea696c3",
+      "cluster_id": "C_9f274ec5a356",
+      "split": "train",
+      "ligands": {
+        "2vvn": "L_1a7765c40ba3",
+        "2w4x": "L_237c5316db86",
+        "2w66": "L_8510d2c5d1c2",
+        "2wca": "L_2ff93f4701d3",
+        "2xj7": "L_cab52fffbe99"
+      }
+    },
+    {
+      "target_id": "T_c02aa2f6aa9e",
+      "cluster_id": "C_39edf9c6cbfc",
+      "split": "train",
+      "ligands": {
+        "1vso": "L_813512b0fe9c",
+        "3fv1": "L_4ffd847e96b4",
+        "3fv2": "L_6f63f99e8c94",
+        "3gbb": "L_9fe597903532",
+        "4dld": "L_e8785220d89c"
+      }
+    },
+    {
+      "target_id": "T_c04586166dec",
+      "cluster_id": "C_1edb03e12da4",
+      "split": "dev",
+      "ligands": {
+        "1bcu": "L_7926063764fd",
+        "1oyt": "L_66811dd87b27",
+        "2zda": "L_f837f9e93fe2",
+        "3bv9": "L_a2389147d6d9",
+        "3utu": "L_fef2912056c0"
+      }
+    },
+    {
+      "target_id": "T_c6c43b9efad5",
+      "cluster_id": "C_81b4019c21b4",
+      "split": "train",
+      "ligands": {
+        "3ebp": "L_59338612a82b",
+        "3g2n": "L_72aaeaffc3f5",
+        "3l7b": "L_5882f6b2525d",
+        "3syr": "L_87a4d9ace81a",
+        "4eky": "L_f30fffe92c48"
+      }
+    },
+    {
+      "target_id": "T_c83e538499d9",
+      "cluster_id": "C_704da1b2948c",
+      "split": "train",
+      "ligands": {
+        "1qkt": "L_779f84032702",
+        "2p15": "L_0296dc6b3596",
+        "2pog": "L_b8eb53e81dd9",
+        "2qe4": "L_ea8b8505dbaa",
+        "4mgd": "L_8968c4261552"
+      }
+    },
+    {
+      "target_id": "T_cbd24ca05421",
+      "cluster_id": "C_1afa51fc41c9",
+      "split": "train",
+      "ligands": {
+        "2xb8": "L_60e927b5b436",
+        "3n76": "L_cb4805e0f2f3",
+        "3n7a": "L_064c72341b73",
+        "3n86": "L_081114cea316",
+        "4ciw": "L_66a2998f9e37"
+      }
+    },
+    {
+      "target_id": "T_d64a02f38533",
+      "cluster_id": "C_613a25d352e1",
+      "split": "train",
+      "ligands": {
+        "2r9w": "L_a3a126cbdada",
+        "3gr2": "L_98c9f9503275",
+        "3gv9": "L_b7cee5812ff2",
+        "4jxs": "L_ed802282be08",
+        "4kz6": "L_e441c0c1a80f"
+      }
+    },
+    {
+      "target_id": "T_e0206047b633",
+      "cluster_id": "C_00bb5600dcfa",
+      "split": "dev",
+      "ligands": {
+        "2wn9": "L_0fefcd022747",
+        "2wnc": "L_489a424bfdba",
+        "2x00": "L_2d3b7c1f0d33",
+        "2xys": "L_62a8c3c47f3c",
+        "2ymd": "L_5126b1b703af"
+      }
+    },
+    {
+      "target_id": "T_e25ce65cb5db",
+      "cluster_id": "C_5f4232bcc48d",
+      "split": "test",
+      "ligands": {
+        "3arp": "L_3249c9f7da08",
+        "3arq": "L_4b42522a7ff2",
+        "3aru": "L_c5c8e1135396",
+        "3arv": "L_734019ca5e32",
+        "3ary": "L_a29e786330f7"
+      }
+    },
+    {
+      "target_id": "T_eb03443884fc",
+      "cluster_id": "C_16d2382ea19b",
+      "split": "test",
+      "ligands": {
+        "3coy": "L_3819cc982a77",
+        "3coz": "L_087d7994edd3",
+        "3ivg": "L_04dade28790c",
+        "4ddh": "L_2174bf4d8bc3",
+        "4ddk": "L_16e15b7db7f1"
+      }
+    },
+    {
+      "target_id": "T_f18deb6af134",
+      "cluster_id": "C_bbbec9752e0d",
+      "split": "train",
+      "ligands": {
+        "1qf1": "L_3921874fe119",
+        "1z9g": "L_8affa79fcd48",
+        "3fcq": "L_4c2bc8411878",
+        "4tmn": "L_d2095d219cce",
+        "5tmn": "L_2a823e68e176"
+      }
+    },
+    {
+      "target_id": "T_f428e3dff133",
+      "cluster_id": "C_bd472b740640",
+      "split": "train",
+      "ligands": {
+        "2zb1": "L_d62a2d8ff888",
+        "3e92": "L_f1da0bdea2b9",
+        "3e93": "L_357d9f568c85",
+        "4dli": "L_800eb3c856c4",
+        "4f9w": "L_8e6cf9a0995c"
+      }
+    },
+    {
+      "target_id": "T_fd25627fd848",
+      "cluster_id": "C_dc63cb1c83d5",
+      "split": "dev",
+      "ligands": {
+        "3g2z": "L_6908ac0b433f",
+        "3g31": "L_c9cfda14f50c",
+        "4de1": "L_37da86b318cc",
+        "4de2": "L_9b0cc9d06686",
+        "4de3": "L_ae6a0d1b05ea"
+      }
+    }
+  ]
+}

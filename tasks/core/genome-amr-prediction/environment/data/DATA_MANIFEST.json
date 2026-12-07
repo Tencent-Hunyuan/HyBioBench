@@ -1,0 +1,51 @@
+{
+  "task": "genome-amr-prediction",
+  "hosting": "github_release",
+  "github_repo": "Tencent-Hunyuan/HyBioBench",
+  "release_tag": "data-v1.0",
+  "full_data_size": "105.2 MB",
+  "data_license": "CC-BY-4.0 (CRyPTIC Consortium Dataset, Zenodo v3.4.1 and v1.1.1)",
+  "source_urls": [
+    "https://doi.org/10.5281/zenodo.22128395",
+    "https://doi.org/10.5281/zenodo.15679731"
+  ],
+  "files": [
+    {
+      "local_path": "environment/data/dev_mutations.parquet",
+      "size_bytes": 15284492,
+      "sha256": "c7409ccbe98e48440e0d1847927a6ea676bc8135a0545aebd4531240390a36d0",
+      "parts": [
+        {
+          "asset": "genome-amr-prediction__dev_mutations.parquet",
+          "size_bytes": 15284492,
+          "sha256": "c7409ccbe98e48440e0d1847927a6ea676bc8135a0545aebd4531240390a36d0"
+        }
+      ]
+    },
+    {
+      "local_path": "environment/data/test_mutations.parquet",
+      "size_bytes": 37926151,
+      "sha256": "60eecf1f05802a10199d32ee57caa5be48d198206041801154f16a02a04beb12",
+      "parts": [
+        {
+          "asset": "genome-amr-prediction__test_mutations.parquet",
+          "size_bytes": 37926151,
+          "sha256": "60eecf1f05802a10199d32ee57caa5be48d198206041801154f16a02a04beb12"
+        }
+      ]
+    },
+    {
+      "local_path": "environment/data/train_mutations.parquet",
+      "size_bytes": 51944318,
+      "sha256": "4910ee36c3f3e3b9d9252cc8e291e185b93871ef3b3f10a3c8eb4a5c50bfb350",
+      "parts": [
+        {
+          "asset": "genome-amr-prediction__train_mutations.parquet",
+          "size_bytes": 51944318,
+          "sha256": "4910ee36c3f3e3b9d9252cc8e291e185b93871ef3b3f10a3c8eb4a5c50bfb350"
+        }
+      ]
+    }
+  ],
+  "note": "Complete SHA-256 manifest for GitHub Releases (Tencent-Hunyuan/HyBioBench tag data-v1.0)."
+}

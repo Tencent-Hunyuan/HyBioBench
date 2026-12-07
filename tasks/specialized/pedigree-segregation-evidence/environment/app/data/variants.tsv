@@ -1,0 +1,63 @@
+case_id	gene	variation	disease	mondo_id	inheritance	paper_path	supplement_paths	protocol_id
+case-cdee2bbddfd8fcde	RS1	NM_000330.4(RS1):c.581T>A (p.Ile194Asn)	X-linked retinoschisis	MONDO:0010725	X-linked inheritance (recessive (HP:0001419))	/app/data/papers/paper-e4d6273b0762b8ef.pdf		paper-review-pilot-v1
+case-1866a4513f67a6d3	RPE65	NM_000329.3(RPE65):c.1451G>T (p.Gly484Val)	RPE65-related recessive retinopathy	MONDO:0100368	Autosomal recessive inheritance	/app/data/papers/paper-57107ccee573fdb4.pdf		paper-review-pilot-v1
+case-49a17e8d6c5c9e5d	MYOC	NM_000261.2:c.1348A>T	juvenile open angle glaucoma	MONDO:0020367	Autosomal dominant inheritance	/app/data/papers/paper-4f3a763736b7e28e.pdf		paper-review-pilot-v1
+case-41be0d993f8ea188	MT-TA	NC_012920.1:m.5610G>A	mitochondrial disease	MONDO:0044970	Mitochondrial inheritance	/app/data/papers/paper-06a2762eb982b7d5.pdf		paper-review-pilot-v1
+case-da4642620ab96783	RS1	NM_000330.4(RS1):c.53-1G>A	X-linked retinoschisis	MONDO:0010725	X-linked inheritance	/app/data/papers/paper-c47a35da1322753b.pdf		paper-review-pilot-v1
+case-a5a6e592a8372710	CYP1B1	NM_000104.4(CYP1B1):c.1169G>A (p.Arg390His)	CYP1B1-related glaucoma with or without anterior segment dysgenesis	MONDO:0800472	Autosomal recessive inheritance	/app/data/papers/paper-a136cd8336a59038.pdf		paper-review-pilot-v1
+case-cd0f97e3585aa6ee	RPE65	NM_000329.3(RPE65):c.1291T>C (p.Tyr431His)	RPE65-related recessive retinopathy	MONDO:0100368	Autosomal recessive inheritance	/app/data/papers/paper-624ab271c971b7fc.pdf		paper-review-pilot-v1
+case-4e0e13a637da02bf	CAPN3	NM_000070.3(CAPN3):c.2243G>A (p.Arg748Gln)	autosomal recessive limb-girdle muscular dystrophy	MONDO:0015152	Autosomal recessive inheritance	/app/data/papers/paper-d85a1ef1e3ee4aa0.pdf		paper-review-pilot-v1
+case-994ae76954c66c02	FOXN1	NM_001369369.1(FOXN1):c.1392_1401del (p.Pro465fs)	T-cell immunodeficiency, congenital alopecia, and nail dystrophy	MONDO:0011132	Semidominant inheritance	/app/data/papers/paper-a30a2fd79b920e45.pdf		paper-review-pilot-v1
+case-614a58eb7544eebb	RPGR	NM_001034853.2:c.2311del	RPGR-related retinopathy	MONDO:0100437	X-linked inheritance	/app/data/papers/paper-2387a6a7b0715df7.pdf		paper-review-pilot-v1
+case-bbbf93e7962feee8	HNF1A	NM_001306179.2:c.319C>A	monogenic diabetes	MONDO:0015967	Autosomal dominant inheritance	/app/data/papers/paper-d62bfc12d217bb00.pdf		paper-review-pilot-v1
+case-de8e3d375743cc5e	CYP1B1	NM_000104.4(CYP1B1):c.868dup (p.Arg290fs)	CYP1B1-related glaucoma with or without anterior segment dysgenesis	MONDO:0800472	Autosomal recessive inheritance	/app/data/papers/paper-ecf874220f95280a.pdf		paper-review-pilot-v1
+case-1248abd0b73248a8	GCK	NM_000162.5(GCK):c.1024A>C (p.Thr342Pro)	monogenic diabetes	MONDO:0015967	Semidominant inheritance	/app/data/papers/paper-8fc2d8e2ece480c4.pdf		paper-review-pilot-v1
+case-a0b2370aefe2dd29	RPE65	NM_000329.3(RPE65):c.560G>A (p.Gly187Glu)	RPE65-related recessive retinopathy	MONDO:0100368	Autosomal recessive inheritance	/app/data/papers/paper-78551887b7c63208.pdf		paper-review-pilot-v1
+case-5d735e49bce389ec	GUCY2D	NM_000180.4(GUCY2D):c.2384G>A (p.Arg795Gln)	GUCY2D-related recessive retinopathy	MONDO:0100453	Autosomal recessive inheritance	/app/data/papers/paper-b815bed8e573dabe.pdf		paper-review-pilot-v1
+case-5b088470841cdc2e	GCK	NM_000162.5(GCK):c.363+1G>A (IVS3+1G>A)	monogenic diabetes	MONDO:0015967	Semidominant inheritance	/app/data/papers/paper-d62bfc12d217bb00.pdf		paper-review-pilot-v1
+case-d5647f4ebf1f7802	RPGR	NM_001034853.2(RPGR):c.2964_2965del (p.Glu989fs)	RPGR-related retinopathy	MONDO:0100437	X-linked inheritance	/app/data/papers/paper-cc8998344b6d0dff.pdf		paper-review-pilot-v1
+case-4c39c1f243af03f8	DICER1	NR_172720.1:n.2097+213A>G	DICER1-related tumor predisposition	MONDO:0100216	Autosomal dominant inheritance	/app/data/papers/paper-272d600c2374c3c1.pdf		paper-review-pilot-v1
+case-7b302b92cf3982a2	VWF	NM_000552.5:c.4586_4591del	von Willebrand disease type 2A	MONDO:0015628	Autosomal dominant inheritance	/app/data/papers/paper-d374e5765b5b26d1.pdf		paper-review-pilot-v1
+case-78610bd8eabc667f	HNF4A	NM_175914.5(HNF4A):c.1052T>G (p.Met351Arg)	monogenic diabetes	MONDO:0015967	Autosomal dominant inheritance	/app/data/papers/paper-16903e6068fb1fb4.pdf		paper-review-pilot-v1
+case-0c6abbb2f86a8e8f	HNF4A	NM_175914.5(HNF4A):c.537G>C (p.Trp179Cys)	monogenic diabetes	MONDO:0015967	Autosomal dominant inheritance	/app/data/papers/paper-14e57b1776221db3.pdf		paper-review-pilot-v1
+case-63edf745ba4d66fc	RYR1	NM_000540.3(RYR1):c.14539G>C (p.Val4847Leu)	malignant hyperthermia of anesthesia	MONDO:0018493	Autosomal dominant inheritance	/app/data/papers/paper-a6bdd913a587b708.pdf		paper-review-pilot-v1
+case-b0deb7919d7f923e	RPGR	NM_001034853.2:c.3001G>T	RPGR-related retinopathy	MONDO:0100437	X-linked inheritance	/app/data/papers/paper-c1880af2475af8c0.pdf		paper-review-pilot-v1
+case-f5916d3653d9d598	RPGR	NM_001034853.2(RPGR):c.2790_2791del (p.Glu931fs)	RPGR-related retinopathy	MONDO:0100437	X-linked inheritance	/app/data/papers/paper-cc8998344b6d0dff.pdf		paper-review-pilot-v1
+case-8396d9e6abd85943	MYOC	NM_000261.2:c.1008del	open-angle glaucoma	MONDO:0005338	Autosomal dominant inheritance	/app/data/papers/paper-9aca3b99d33cd3c5.pdf		paper-review-pilot-v1
+case-89563bf96b1203d7	RPGR	NM_001034853.2(RPGR):c.2730_2731del (p.Glu911fs)	RPGR-related retinopathy	MONDO:0100437	X-linked inheritance	/app/data/papers/paper-c1880af2475af8c0.pdf		paper-review-pilot-v1
+case-6311862075542ebc	CEP290	NM_025114.4(CEP290):c.955del (p.Ser319fs)	CEP290-related ciliopathy	MONDO:0100451	Autosomal recessive inheritance	/app/data/papers/paper-a351deaab8e31c0b.pdf		paper-review-pilot-v1
+case-6ef7798ccd83991c	RPGR	NM_001034853.2(RPGR):c.492G>T (p.Trp164Cys)	RPGR-related retinopathy	MONDO:0100437	X-linked inheritance	/app/data/papers/paper-e613f62274b803a1.pdf		paper-review-pilot-v1
+case-a2eb8dc4a0770541	RPGR	NM_001034853.2:c.1399C>T	RPGR-related retinopathy	MONDO:0100437	X-linked inheritance (dominant (HP:0001423))	/app/data/papers/paper-c1880af2475af8c0.pdf		paper-review-pilot-v1
+case-ce1b89a64b411078	TP53	NM_000546.6(TP53):c.490A>G (p.Lys164Glu)	Li-Fraumeni syndrome	MONDO:0018875	Autosomal dominant inheritance	/app/data/papers/paper-546563c4e804c27a.pdf		paper-review-pilot-v1
+case-330d3da6db843c6c	MYOC	NM_000261.2:c.622G>T	open-angle glaucoma	MONDO:0005338	Autosomal dominant inheritance	/app/data/papers/paper-88db34c3a2b878b8.pdf		paper-review-pilot-v1
+case-1f91deb9806a5cac	RPGR	NM_001034853.2:c.3399del	RPGR-related retinopathy	MONDO:0100437	X-linked inheritance	/app/data/papers/paper-548c888095c3aabf.pdf		paper-review-pilot-v1
+case-3e0cc5549515a3ae	RPGR	NM_001034853.2(RPGR):c.3457T>A (p.Ter1153Lys)	RPGR-related retinopathy	MONDO:0100437	X-linked inheritance (dominant (HP:0001423))	/app/data/papers/paper-ba63e1cafd235880.pdf		paper-review-pilot-v1
+case-b4c795d701bc2d4e	USH2A	NM_206933.4(USH2A):c.12874A>G (p.Asn4292Asp)	inherited retinal dystrophy	MONDO:0019118	Autosomal recessive inheritance	/app/data/papers/paper-d0d4cbb36af80f3a.pdf		paper-review-pilot-v1
+case-f5647fe5cdb12992	ABCA4	NM_000350.3(ABCA4):c.4195G>T (p.Glu1399Ter)	ABCA4-related retinopathy	MONDO:0800406	Autosomal recessive inheritance	/app/data/papers/paper-9af9e797e054ef04.pdf		paper-review-pilot-v1
+case-9b0977010ddd7eec	USH2A	NM_206933.2(USH2A):c.5581G>A (p.Gly1861Ser)	Usher syndrome	MONDO:0019501	Autosomal recessive inheritance	/app/data/papers/paper-86e62655006b3609.pdf		paper-review-pilot-v1
+case-7b3218e0f5970423	APC	NM_001354906.2:c.463+4_463+19del	familial adenomatous polyposis 1	MONDO:0021056	Autosomal dominant inheritance	/app/data/papers/paper-dc2686385a22c346.pdf		paper-review-pilot-v1
+case-4b158ef195d4aa6e	RPGR	NM_001034853.2:c.1070G>A	RPGR-related retinopathy	MONDO:0100437	X-linked inheritance	/app/data/papers/paper-548c888095c3aabf.pdf		paper-review-pilot-v1
+case-58b0f88a3dae6884	RPE65	NM_000329.3(RPE65):c.544C>T (p.His182Tyr)	RPE65-related recessive retinopathy	MONDO:0100368	Autosomal recessive inheritance	/app/data/papers/paper-7e781afa98e5e4b8.pdf		paper-review-pilot-v1
+case-d7cffbcc3be4d467	MYOC	NM_000261.2:c.1151A>G	open-angle glaucoma	MONDO:0005338	Autosomal dominant inheritance	/app/data/papers/paper-b386bdcd99ff2842.pdf		paper-review-pilot-v1
+case-03066ed0650518e9	GJB2	NM_004004.6(GJB2):c.-22-2A>C	nonsyndromic genetic deafness	MONDO:0019497	Autosomal recessive inheritance	/app/data/papers/paper-ce7b576fab71e838.pdf		paper-review-pilot-v1
+case-99a7bdb5a103f881	RPE65	NM_000329.3(RPE65):c.131G>A (p.Arg44Gln)	RPE65-related recessive retinopathy	MONDO:0100368	Autosomal recessive inheritance	/app/data/papers/paper-9e9570b435105d3f.pdf		paper-review-pilot-v1
+case-e19f057defb8c161	GCK	NM_000162.5(GCK):c.410A>G (p.His137Arg)	monogenic diabetes	MONDO:0015967	Semidominant inheritance	/app/data/papers/paper-0c66414dd0044bd4.pdf		paper-review-pilot-v1
+case-c86733edec2bae59	HNF4A	NM_175914.5(HNF4A):c.582+1G>A	monogenic diabetes	MONDO:0015967	Autosomal dominant inheritance	/app/data/papers/paper-16903e6068fb1fb4.pdf		paper-review-pilot-v1
+case-0d04300758df27ba	BRCA2	NM_000059.4(BRCA2):c.7847C>T (p.Ser2616Phe)	BRCA2-related cancer predisposition	MONDO:0700269	Autosomal dominant inheritance	/app/data/papers/paper-2d69cd9fdf709e8e.pdf		paper-review-pilot-v1
+case-fa36f5d6bd841b65	RS1	NM_000330.4:c.26del	X-linked retinoschisis	MONDO:0010725	X-linked inheritance (recessive (HP:0001419))	/app/data/papers/paper-4a3588c9fc072da2.pdf		paper-review-pilot-v1
+case-ade827e302d6d9f5	MYO7A	NM_000260.4(MYO7A):c.2904G>T (p.Glu968Asp)	Usher syndrome type 1B	MONDO:0700087	Autosomal recessive inheritance	/app/data/papers/paper-ac392421e4bf3a02.pdf		paper-review-pilot-v1
+case-86a862972373c912	HNF1A	NM_001306179.2:c.1623+1G>A	monogenic diabetes	MONDO:0015967	Autosomal dominant inheritance	/app/data/papers/paper-f3d34131e78939cd.pdf		paper-review-pilot-v1
+case-c8f33cafefda23b5	HNF4A	NM_175914.5:c.256_257del	monogenic diabetes	MONDO:0015967	Autosomal dominant inheritance	/app/data/papers/paper-d62bfc12d217bb00.pdf		paper-review-pilot-v1
+case-4e3b56408244cdab	GUCY2D	NM_000180.4(GUCY2D):c.722-1G>T	GUCY2D-related recessive retinopathy	MONDO:0100453	Autosomal recessive inheritance	/app/data/papers/paper-06edc84cbbeb8390.pdf		paper-review-pilot-v1
+case-9a34d33971a009ee	USH2A	NM_206933.2(USH2A):c.8559-2A>G	Usher syndrome	MONDO:0019501	Autosomal recessive inheritance	/app/data/papers/paper-be497ba7c781adee.pdf		paper-review-pilot-v1
+case-52fcb9f6823f9caf	MYOC	NM_000261.2:c.1111T>G	open-angle glaucoma	MONDO:0005338	Autosomal dominant inheritance	/app/data/papers/paper-594c003baffb2e65.pdf		paper-review-pilot-v1
+case-2245358d58c9bbd6	MYOC	NM_000261.2:c.1456C>T	open-angle glaucoma	MONDO:0005338	Autosomal dominant inheritance	/app/data/papers/paper-669f803f173fff16.pdf		paper-review-pilot-v1
+case-0c030e58639eb466	ABCA4	NM_000350.3(ABCA4):c.1819G>A (p.Gly607Arg)	ABCA4-related retinopathy	MONDO:0800406	Autosomal recessive inheritance	/app/data/papers/paper-02877fd09848c9ea.pdf		paper-review-pilot-v1
+case-50078c9858e49e5d	RPGR	NM_001034853.2:c.2330_2331del	RPGR-related retinopathy	MONDO:0100437	X-linked inheritance	/app/data/papers/paper-8f3c94a27a9ede5e.pdf		paper-review-pilot-v1
+case-c6578d515f523eca	RPE65	NM_000329.3(RPE65):c.726-2A>T	RPE65-related recessive retinopathy	MONDO:0100368	Autosomal recessive inheritance	/app/data/papers/paper-57107ccee573fdb4.pdf		paper-review-pilot-v1
+case-59c89ae7d45f6382	CAPN3	NM_000070.3(CAPN3):c.700G>A (p.Gly234Arg)	autosomal recessive limb-girdle muscular dystrophy	MONDO:0015152	Autosomal recessive inheritance	/app/data/papers/paper-a7e6d000e3eb6ef0.pdf		paper-review-pilot-v1
+case-9cee497a27d99a7c	CYP1B1	NM_000104.4(CYP1B1):c.1120G>A (p.Asp374Asn)	CYP1B1-related glaucoma with or without anterior segment dysgenesis	MONDO:0800472	Autosomal recessive inheritance	/app/data/papers/paper-1b536a4e4f6abcc1.pdf		paper-review-pilot-v1
+case-d7c4292b2aebb8d3	MYOC	NM_000261.2(MYOC):c.1153G>A (p.Glu385Lys)	open-angle glaucoma	MONDO:0005338	Autosomal dominant inheritance	/app/data/papers/paper-441f0be365797546.pdf		paper-review-pilot-v1
+case-035b9ddf1a4d6c20	RPGR	NM_001034853.2(RPGR):c.1693C>T (p.Gln565Ter)	RPGR-related retinopathy	MONDO:0100437	X-linked inheritance	/app/data/papers/paper-548c888095c3aabf.pdf		paper-review-pilot-v1
+case-539b214db7aa07b8	PIK3R1	NM_181523.3(PIK3R1):c.1425+1G>C	PIK3R1-related immunodeficiency and SHORT syndrome	MONDO:1060136	Autosomal dominant inheritance	/app/data/papers/paper-0a07954c1087d88e.pdf		paper-review-pilot-v1
+case-6ef570eec03cc855	MT-ATP6	m.8618dupT	mitochondrial disease	MONDO:0044970	Mitochondrial inheritance	/app/data/papers/paper-af92f181c000471c.pdf		paper-review-pilot-v1

@@ -1,0 +1,16 @@
+{
+  "task": "plasmid-reconstruction-amr-localization",
+  "hosting": "build_script",
+  "github_repo": "",
+  "release_tag": "",
+  "full_data_size": "484.2 MB",
+  "data_license": "CC-BY-4.0 (PlasEval Zenodo record); no license file in the plasgraph2-datasets repository; Public Domain (NCBI AMRFinderPlus, US Government work); MIT (PlasBin-flow)",
+  "source_urls": [
+    "https://github.com/fmfi-compbio/plasgraph2-datasets",
+    "https://doi.org/10.5281/zenodo.13117709",
+    "https://ftp.ncbi.nlm.nih.gov/pathogen/Antimicrobial_resistance/AMRFinderPlus/database/",
+    "https://github.com/cchauve/PlasBin-flow"
+  ],
+  "files": [],
+  "note": "Source-built dataset: raw files are not hosted in Git or GitHub Releases; run the local build script."
+}

@@ -1,0 +1,2769 @@
+{
+  "cell_types": [
+    {
+      "supertype": "0001 CLA-EPd-CTX Car3 Glut_1",
+      "subclass": "001 CLA-EPd-CTX Car3 Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0002 CLA-EPd-CTX Car3 Glut_2",
+      "subclass": "001 CLA-EPd-CTX Car3 Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0003 IT EP-CLA Glut_1",
+      "subclass": "002 IT EP-CLA Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0004 IT EP-CLA Glut_2",
+      "subclass": "002 IT EP-CLA Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0005 IT EP-CLA Glut_3",
+      "subclass": "002 IT EP-CLA Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0006 IT EP-CLA Glut_4",
+      "subclass": "002 IT EP-CLA Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0007 L5/6 IT TPE-ENT Glut_1",
+      "subclass": "003 L5/6 IT TPE-ENT Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0008 L5/6 IT TPE-ENT Glut_2",
+      "subclass": "003 L5/6 IT TPE-ENT Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0009 L5/6 IT TPE-ENT Glut_3",
+      "subclass": "003 L5/6 IT TPE-ENT Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0010 L5/6 IT TPE-ENT Glut_4",
+      "subclass": "003 L5/6 IT TPE-ENT Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0011 L5/6 IT TPE-ENT Glut_5",
+      "subclass": "003 L5/6 IT TPE-ENT Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0013 L6 IT CTX Glut_1",
+      "subclass": "004 L6 IT CTX Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0014 L6 IT CTX Glut_2",
+      "subclass": "004 L6 IT CTX Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0015 L6 IT CTX Glut_3",
+      "subclass": "004 L6 IT CTX Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0016 L6 IT CTX Glut_4",
+      "subclass": "004 L6 IT CTX Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0017 L6 IT CTX Glut_5",
+      "subclass": "004 L6 IT CTX Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0018 L5 IT CTX Glut_1",
+      "subclass": "005 L5 IT CTX Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0019 L5 IT CTX Glut_2",
+      "subclass": "005 L5 IT CTX Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0020 L5 IT CTX Glut_3",
+      "subclass": "005 L5 IT CTX Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0021 L5 IT CTX Glut_4",
+      "subclass": "005 L5 IT CTX Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0022 L5 IT CTX Glut_5",
+      "subclass": "005 L5 IT CTX Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0023 L4/5 IT CTX Glut_1",
+      "subclass": "006 L4/5 IT CTX Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0024 L4/5 IT CTX Glut_2",
+      "subclass": "006 L4/5 IT CTX Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0025 L4/5 IT CTX Glut_3",
+      "subclass": "006 L4/5 IT CTX Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0026 L4/5 IT CTX Glut_4",
+      "subclass": "006 L4/5 IT CTX Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0027 L4/5 IT CTX Glut_5",
+      "subclass": "006 L4/5 IT CTX Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0028 L4/5 IT CTX Glut_6",
+      "subclass": "006 L4/5 IT CTX Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0029 L2/3 IT CTX Glut_1",
+      "subclass": "007 L2/3 IT CTX Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0030 L2/3 IT CTX Glut_2",
+      "subclass": "007 L2/3 IT CTX Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0031 L2/3 IT CTX Glut_3",
+      "subclass": "007 L2/3 IT CTX Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0032 L2/3 IT CTX Glut_4",
+      "subclass": "007 L2/3 IT CTX Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0033 L2/3 IT ENT Glut_1",
+      "subclass": "008 L2/3 IT ENT Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0034 L2/3 IT ENT Glut_2",
+      "subclass": "008 L2/3 IT ENT Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0035 L2/3 IT ENT Glut_3",
+      "subclass": "008 L2/3 IT ENT Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0036 L2/3 IT ENT Glut_4",
+      "subclass": "008 L2/3 IT ENT Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0037 L2/3 IT ENT Glut_5",
+      "subclass": "008 L2/3 IT ENT Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0038 L2/3 IT ENT Glut_6",
+      "subclass": "008 L2/3 IT ENT Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0039 L2/3 IT PIR-ENTl Glut_1",
+      "subclass": "009 L2/3 IT PIR-ENTl Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0040 L2/3 IT PIR-ENTl Glut_2",
+      "subclass": "009 L2/3 IT PIR-ENTl Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0041 L2/3 IT PIR-ENTl Glut_3",
+      "subclass": "009 L2/3 IT PIR-ENTl Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0042 L2/3 IT PIR-ENTl Glut_4",
+      "subclass": "009 L2/3 IT PIR-ENTl Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0043 L2/3 IT PIR-ENTl Glut_5",
+      "subclass": "009 L2/3 IT PIR-ENTl Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0044 L2/3 IT PIR-ENTl Glut_6",
+      "subclass": "009 L2/3 IT PIR-ENTl Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0045 L2/3 IT PIR-ENTl Glut_7",
+      "subclass": "009 L2/3 IT PIR-ENTl Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0046 IT AON-TT-DP Glut_1",
+      "subclass": "010 IT AON-TT-DP Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0047 IT AON-TT-DP Glut_2",
+      "subclass": "010 IT AON-TT-DP Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0048 IT AON-TT-DP Glut_3",
+      "subclass": "010 IT AON-TT-DP Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0049 IT AON-TT-DP Glut_4",
+      "subclass": "010 IT AON-TT-DP Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0050 IT AON-TT-DP Glut_5",
+      "subclass": "010 IT AON-TT-DP Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0051 L2 IT ENT-po Glut_1",
+      "subclass": "011 L2 IT ENT-po Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0056 MEA Slc17a7 Glut_2",
+      "subclass": "012 MEA Slc17a7 Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0058 COAp Grxcr2 Glut_1",
+      "subclass": "013 COAp Grxcr2 Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0059 COAp Grxcr2 Glut_2",
+      "subclass": "013 COAp Grxcr2 Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0061 LA-BLA-BMA-PA Glut_2",
+      "subclass": "014 LA-BLA-BMA-PA Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0062 LA-BLA-BMA-PA Glut_3",
+      "subclass": "014 LA-BLA-BMA-PA Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0063 LA-BLA-BMA-PA Glut_4",
+      "subclass": "014 LA-BLA-BMA-PA Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0067 ENTmv-PA-COAp Glut_2",
+      "subclass": "015 ENTmv-PA-COAp Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0069 CA1-ProS Glut_1",
+      "subclass": "016 CA1-ProS Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0070 CA1-ProS Glut_2",
+      "subclass": "016 CA1-ProS Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0072 CA1-ProS Glut_4",
+      "subclass": "016 CA1-ProS Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0073 CA1-ProS Glut_5",
+      "subclass": "016 CA1-ProS Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0074 CA1-ProS Glut_6",
+      "subclass": "016 CA1-ProS Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0078 CA3 Glut_4",
+      "subclass": "017 CA3 Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0080 L2 IT PPP-APr Glut_1",
+      "subclass": "018 L2 IT PPP-APr Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0081 L2 IT PPP-APr Glut_2",
+      "subclass": "018 L2 IT PPP-APr Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0082 L2 IT PPP-APr Glut_3",
+      "subclass": "018 L2 IT PPP-APr Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0083 L2 IT PPP-APr Glut_4",
+      "subclass": "018 L2 IT PPP-APr Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0084 L2/3 IT PPP Glut_1",
+      "subclass": "019 L2/3 IT PPP Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0085 L2/3 IT PPP Glut_2",
+      "subclass": "019 L2/3 IT PPP Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0086 L2/3 IT PPP Glut_3",
+      "subclass": "019 L2/3 IT PPP Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0087 L2/3 IT RSP Glut_1",
+      "subclass": "020 L2/3 IT RSP Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0088 L2/3 IT RSP Glut_2",
+      "subclass": "020 L2/3 IT RSP Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0089 L4 RSP-ACA Glut_1",
+      "subclass": "021 L4 RSP-ACA Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0090 L5 ET CTX Glut_1",
+      "subclass": "022 L5 ET CTX Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0091 L5 ET CTX Glut_2",
+      "subclass": "022 L5 ET CTX Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0092 L5 ET CTX Glut_3",
+      "subclass": "022 L5 ET CTX Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0093 L5 ET CTX Glut_4",
+      "subclass": "022 L5 ET CTX Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0094 L5 ET CTX Glut_5",
+      "subclass": "022 L5 ET CTX Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0095 L5 ET CTX Glut_6",
+      "subclass": "022 L5 ET CTX Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0096 SUB-ProS Glut_1",
+      "subclass": "023 SUB-ProS Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0097 SUB-ProS Glut_2",
+      "subclass": "023 SUB-ProS Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0098 SUB-ProS Glut_3",
+      "subclass": "023 SUB-ProS Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0099 L5 PPP Glut_1",
+      "subclass": "024 L5 PPP Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0101 CA2-FC-IG Glut_2",
+      "subclass": "025 CA2-FC-IG Glut",
+      "class": "01 IT-ET Glut"
+    },
+    {
+      "supertype": "0103 L6b EPd Glut_1",
+      "subclass": "027 L6b EPd Glut",
+      "class": "02 NP-CT-L6b Glut"
+    },
+    {
+      "supertype": "0104 L6b EPd Glut_2",
+      "subclass": "027 L6b EPd Glut",
+      "class": "02 NP-CT-L6b Glut"
+    },
+    {
+      "supertype": "0105 L6b EPd Glut_3",
+      "subclass": "027 L6b EPd Glut",
+      "class": "02 NP-CT-L6b Glut"
+    },
+    {
+      "supertype": "0106 L6b/CT ENT Glut_1",
+      "subclass": "028 L6b/CT ENT Glut",
+      "class": "02 NP-CT-L6b Glut"
+    },
+    {
+      "supertype": "0107 L6b/CT ENT Glut_2",
+      "subclass": "028 L6b/CT ENT Glut",
+      "class": "02 NP-CT-L6b Glut"
+    },
+    {
+      "supertype": "0108 L6b/CT ENT Glut_3",
+      "subclass": "028 L6b/CT ENT Glut",
+      "class": "02 NP-CT-L6b Glut"
+    },
+    {
+      "supertype": "0109 L6b/CT ENT Glut_4",
+      "subclass": "028 L6b/CT ENT Glut",
+      "class": "02 NP-CT-L6b Glut"
+    },
+    {
+      "supertype": "0110 L6b CTX Glut_1",
+      "subclass": "029 L6b CTX Glut",
+      "class": "02 NP-CT-L6b Glut"
+    },
+    {
+      "supertype": "0111 L6b CTX Glut_2",
+      "subclass": "029 L6b CTX Glut",
+      "class": "02 NP-CT-L6b Glut"
+    },
+    {
+      "supertype": "0112 L6b CTX Glut_3",
+      "subclass": "029 L6b CTX Glut",
+      "class": "02 NP-CT-L6b Glut"
+    },
+    {
+      "supertype": "0113 L6b CTX Glut_4",
+      "subclass": "029 L6b CTX Glut",
+      "class": "02 NP-CT-L6b Glut"
+    },
+    {
+      "supertype": "0114 L6 CT CTX Glut_1",
+      "subclass": "030 L6 CT CTX Glut",
+      "class": "02 NP-CT-L6b Glut"
+    },
+    {
+      "supertype": "0115 L6 CT CTX Glut_2",
+      "subclass": "030 L6 CT CTX Glut",
+      "class": "02 NP-CT-L6b Glut"
+    },
+    {
+      "supertype": "0116 L6 CT CTX Glut_3",
+      "subclass": "030 L6 CT CTX Glut",
+      "class": "02 NP-CT-L6b Glut"
+    },
+    {
+      "supertype": "0117 L6 CT CTX Glut_4",
+      "subclass": "030 L6 CT CTX Glut",
+      "class": "02 NP-CT-L6b Glut"
+    },
+    {
+      "supertype": "0118 L6 CT CTX Glut_5",
+      "subclass": "030 L6 CT CTX Glut",
+      "class": "02 NP-CT-L6b Glut"
+    },
+    {
+      "supertype": "0119 L6 CT CTX Glut_6",
+      "subclass": "030 L6 CT CTX Glut",
+      "class": "02 NP-CT-L6b Glut"
+    },
+    {
+      "supertype": "0120 CT SUB Glut_1",
+      "subclass": "031 CT SUB Glut",
+      "class": "02 NP-CT-L6b Glut"
+    },
+    {
+      "supertype": "0121 CT SUB Glut_2",
+      "subclass": "031 CT SUB Glut",
+      "class": "02 NP-CT-L6b Glut"
+    },
+    {
+      "supertype": "0122 L5 NP CTX Glut_1",
+      "subclass": "032 L5 NP CTX Glut",
+      "class": "02 NP-CT-L6b Glut"
+    },
+    {
+      "supertype": "0123 L5 NP CTX Glut_2",
+      "subclass": "032 L5 NP CTX Glut",
+      "class": "02 NP-CT-L6b Glut"
+    },
+    {
+      "supertype": "0124 L5 NP CTX Glut_3",
+      "subclass": "032 L5 NP CTX Glut",
+      "class": "02 NP-CT-L6b Glut"
+    },
+    {
+      "supertype": "0125 L5 NP CTX Glut_4",
+      "subclass": "032 L5 NP CTX Glut",
+      "class": "02 NP-CT-L6b Glut"
+    },
+    {
+      "supertype": "0126 L5 NP CTX Glut_5",
+      "subclass": "032 L5 NP CTX Glut",
+      "class": "02 NP-CT-L6b Glut"
+    },
+    {
+      "supertype": "0127 NP SUB Glut_1",
+      "subclass": "033 NP SUB Glut",
+      "class": "02 NP-CT-L6b Glut"
+    },
+    {
+      "supertype": "0128 NP SUB Glut_2",
+      "subclass": "033 NP SUB Glut",
+      "class": "02 NP-CT-L6b Glut"
+    },
+    {
+      "supertype": "0129 NP PPP Glut_1",
+      "subclass": "034 NP PPP Glut",
+      "class": "02 NP-CT-L6b Glut"
+    },
+    {
+      "supertype": "0130 OB Eomes Ms4a15 Glut_1",
+      "subclass": "035 OB Eomes Ms4a15 Glut",
+      "class": "03 OB-CR Glut"
+    },
+    {
+      "supertype": "0131 OB Eomes Ms4a15 Glut_2",
+      "subclass": "035 OB Eomes Ms4a15 Glut",
+      "class": "03 OB-CR Glut"
+    },
+    {
+      "supertype": "0132 OB Eomes Ms4a15 Glut_3",
+      "subclass": "035 OB Eomes Ms4a15 Glut",
+      "class": "03 OB-CR Glut"
+    },
+    {
+      "supertype": "0133 OB Eomes Ms4a15 Glut_4",
+      "subclass": "035 OB Eomes Ms4a15 Glut",
+      "class": "03 OB-CR Glut"
+    },
+    {
+      "supertype": "0134 OB Eomes Ms4a15 Glut_5",
+      "subclass": "035 OB Eomes Ms4a15 Glut",
+      "class": "03 OB-CR Glut"
+    },
+    {
+      "supertype": "0135 HPF CR Glut_1",
+      "subclass": "036 HPF CR Glut",
+      "class": "03 OB-CR Glut"
+    },
+    {
+      "supertype": "0136 DG Glut_1",
+      "subclass": "037 DG Glut",
+      "class": "04 DG-IMN Glut"
+    },
+    {
+      "supertype": "0137 DG Glut_2",
+      "subclass": "037 DG Glut",
+      "class": "04 DG-IMN Glut"
+    },
+    {
+      "supertype": "0138 DG Glut_3",
+      "subclass": "037 DG Glut",
+      "class": "04 DG-IMN Glut"
+    },
+    {
+      "supertype": "0142 DG-PIR Ex IMN_3",
+      "subclass": "038 DG-PIR Ex IMN",
+      "class": "04 DG-IMN Glut"
+    },
+    {
+      "supertype": "0143 OB Meis2 Thsd7b Gaba_1",
+      "subclass": "039 OB Meis2 Thsd7b Gaba",
+      "class": "05 OB-IMN GABA"
+    },
+    {
+      "supertype": "0145 OB Meis2 Thsd7b Gaba_3",
+      "subclass": "039 OB Meis2 Thsd7b Gaba",
+      "class": "05 OB-IMN GABA"
+    },
+    {
+      "supertype": "0146 OB Meis2 Thsd7b Gaba_4",
+      "subclass": "039 OB Meis2 Thsd7b Gaba",
+      "class": "05 OB-IMN GABA"
+    },
+    {
+      "supertype": "0147 OB Meis2 Thsd7b Gaba_5",
+      "subclass": "039 OB Meis2 Thsd7b Gaba",
+      "class": "05 OB-IMN GABA"
+    },
+    {
+      "supertype": "0148 OB Trdn Gaba_1",
+      "subclass": "040 OB Trdn Gaba",
+      "class": "05 OB-IMN GABA"
+    },
+    {
+      "supertype": "0150 OB-in Frmd7 Gaba_1",
+      "subclass": "041 OB-in Frmd7 Gaba",
+      "class": "05 OB-IMN GABA"
+    },
+    {
+      "supertype": "0151 OB-in Frmd7 Gaba_2",
+      "subclass": "041 OB-in Frmd7 Gaba",
+      "class": "05 OB-IMN GABA"
+    },
+    {
+      "supertype": "0152 OB-in Frmd7 Gaba_3",
+      "subclass": "041 OB-in Frmd7 Gaba",
+      "class": "05 OB-IMN GABA"
+    },
+    {
+      "supertype": "0153 OB-in Frmd7 Gaba_4",
+      "subclass": "041 OB-in Frmd7 Gaba",
+      "class": "05 OB-IMN GABA"
+    },
+    {
+      "supertype": "0154 OB-in Frmd7 Gaba_5",
+      "subclass": "041 OB-in Frmd7 Gaba",
+      "class": "05 OB-IMN GABA"
+    },
+    {
+      "supertype": "0157 OB-in Frmd7 Gaba_8",
+      "subclass": "041 OB-in Frmd7 Gaba",
+      "class": "05 OB-IMN GABA"
+    },
+    {
+      "supertype": "0158 OB-out Frmd7 Gaba_1",
+      "subclass": "042 OB-out Frmd7 Gaba",
+      "class": "05 OB-IMN GABA"
+    },
+    {
+      "supertype": "0159 OB-out Frmd7 Gaba_2",
+      "subclass": "042 OB-out Frmd7 Gaba",
+      "class": "05 OB-IMN GABA"
+    },
+    {
+      "supertype": "0160 OB-out Frmd7 Gaba_3",
+      "subclass": "042 OB-out Frmd7 Gaba",
+      "class": "05 OB-IMN GABA"
+    },
+    {
+      "supertype": "0161 OB-mi Frmd7 Gaba_1",
+      "subclass": "043 OB-mi Frmd7 Gaba",
+      "class": "05 OB-IMN GABA"
+    },
+    {
+      "supertype": "0162 OB Dopa-Gaba_1",
+      "subclass": "044 OB Dopa-Gaba",
+      "class": "05 OB-IMN GABA"
+    },
+    {
+      "supertype": "0163 OB Dopa-Gaba_2",
+      "subclass": "044 OB Dopa-Gaba",
+      "class": "05 OB-IMN GABA"
+    },
+    {
+      "supertype": "0164 OB Dopa-Gaba_3",
+      "subclass": "044 OB Dopa-Gaba",
+      "class": "05 OB-IMN GABA"
+    },
+    {
+      "supertype": "0165 OB Dopa-Gaba_4",
+      "subclass": "044 OB Dopa-Gaba",
+      "class": "05 OB-IMN GABA"
+    },
+    {
+      "supertype": "0166 OB-STR-CTX Inh IMN_1",
+      "subclass": "045 OB-STR-CTX Inh IMN",
+      "class": "05 OB-IMN GABA"
+    },
+    {
+      "supertype": "0168 OB-STR-CTX Inh IMN_3",
+      "subclass": "045 OB-STR-CTX Inh IMN",
+      "class": "05 OB-IMN GABA"
+    },
+    {
+      "supertype": "0169 OB-STR-CTX Inh IMN_4",
+      "subclass": "045 OB-STR-CTX Inh IMN",
+      "class": "05 OB-IMN GABA"
+    },
+    {
+      "supertype": "0170 OB-STR-CTX Inh IMN_5",
+      "subclass": "045 OB-STR-CTX Inh IMN",
+      "class": "05 OB-IMN GABA"
+    },
+    {
+      "supertype": "0171 OB-STR-CTX Inh IMN_6",
+      "subclass": "045 OB-STR-CTX Inh IMN",
+      "class": "05 OB-IMN GABA"
+    },
+    {
+      "supertype": "0173 Vip Gaba_1",
+      "subclass": "046 Vip Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0174 Vip Gaba_2",
+      "subclass": "046 Vip Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0175 Vip Gaba_3",
+      "subclass": "046 Vip Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0176 Vip Gaba_4",
+      "subclass": "046 Vip Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0177 Vip Gaba_5",
+      "subclass": "046 Vip Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0178 Vip Gaba_6",
+      "subclass": "046 Vip Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0179 Vip Gaba_7",
+      "subclass": "046 Vip Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0180 Vip Gaba_8",
+      "subclass": "046 Vip Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0181 Vip Gaba_9",
+      "subclass": "046 Vip Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0182 Vip Gaba_10",
+      "subclass": "046 Vip Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0183 Vip Gaba_11",
+      "subclass": "046 Vip Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0184 Vip Gaba_12",
+      "subclass": "046 Vip Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0185 Sncg Gaba_1",
+      "subclass": "047 Sncg Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0186 Sncg Gaba_2",
+      "subclass": "047 Sncg Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0187 Sncg Gaba_3",
+      "subclass": "047 Sncg Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0188 Sncg Gaba_4",
+      "subclass": "047 Sncg Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0189 Sncg Gaba_5",
+      "subclass": "047 Sncg Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0190 Sncg Gaba_6",
+      "subclass": "047 Sncg Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0191 Sncg Gaba_7",
+      "subclass": "047 Sncg Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0192 Sncg Gaba_8",
+      "subclass": "047 Sncg Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0193 RHP-COA Ndnf Gaba_1",
+      "subclass": "048 RHP-COA Ndnf Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0194 RHP-COA Ndnf Gaba_2",
+      "subclass": "048 RHP-COA Ndnf Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0195 RHP-COA Ndnf Gaba_3",
+      "subclass": "048 RHP-COA Ndnf Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0197 RHP-COA Ndnf Gaba_5",
+      "subclass": "048 RHP-COA Ndnf Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0198 RHP-COA Ndnf Gaba_6",
+      "subclass": "048 RHP-COA Ndnf Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0199 Lamp5 Gaba_1",
+      "subclass": "049 Lamp5 Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0200 Lamp5 Gaba_2",
+      "subclass": "049 Lamp5 Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0201 Lamp5 Gaba_3",
+      "subclass": "049 Lamp5 Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0202 Lamp5 Gaba_4",
+      "subclass": "049 Lamp5 Gaba",
+      "class": "06 CTX-CGE GABA"
+    },
+    {
+      "supertype": "0203 Lamp5 Lhx6 Gaba_1",
+      "subclass": "050 Lamp5 Lhx6 Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0204 Pvalb chandelier Gaba_1",
+      "subclass": "051 Pvalb chandelier Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0205 Pvalb Gaba_1",
+      "subclass": "052 Pvalb Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0206 Pvalb Gaba_2",
+      "subclass": "052 Pvalb Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0207 Pvalb Gaba_3",
+      "subclass": "052 Pvalb Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0208 Pvalb Gaba_4",
+      "subclass": "052 Pvalb Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0209 Pvalb Gaba_5",
+      "subclass": "052 Pvalb Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0210 Pvalb Gaba_6",
+      "subclass": "052 Pvalb Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0211 Pvalb Gaba_7",
+      "subclass": "052 Pvalb Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0212 Pvalb Gaba_8",
+      "subclass": "052 Pvalb Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0213 Pvalb Gaba_9",
+      "subclass": "052 Pvalb Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0214 Sst Gaba_1",
+      "subclass": "053 Sst Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0215 Sst Gaba_2",
+      "subclass": "053 Sst Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0216 Sst Gaba_3",
+      "subclass": "053 Sst Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0217 Sst Gaba_4",
+      "subclass": "053 Sst Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0218 Sst Gaba_5",
+      "subclass": "053 Sst Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0219 Sst Gaba_6",
+      "subclass": "053 Sst Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0220 Sst Gaba_7",
+      "subclass": "053 Sst Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0221 Sst Gaba_8",
+      "subclass": "053 Sst Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0222 Sst Gaba_9",
+      "subclass": "053 Sst Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0223 Sst Gaba_10",
+      "subclass": "053 Sst Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0224 Sst Gaba_11",
+      "subclass": "053 Sst Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0225 Sst Gaba_12",
+      "subclass": "053 Sst Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0226 Sst Gaba_13",
+      "subclass": "053 Sst Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0227 Sst Gaba_14",
+      "subclass": "053 Sst Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0228 Sst Gaba_15",
+      "subclass": "053 Sst Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0229 Sst Gaba_16",
+      "subclass": "053 Sst Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0230 Sst Gaba_17",
+      "subclass": "053 Sst Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0231 Sst Gaba_18",
+      "subclass": "053 Sst Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0232 Sst Gaba_19",
+      "subclass": "053 Sst Gaba",
+      "class": "07 CTX-MGE GABA"
+    },
+    {
+      "supertype": "0234 STR Prox1 Lhx6 Gaba_2",
+      "subclass": "054 STR Prox1 Lhx6 Gaba",
+      "class": "08 CNU-MGE GABA"
+    },
+    {
+      "supertype": "0235 STR Prox1 Lhx6 Gaba_3",
+      "subclass": "054 STR Prox1 Lhx6 Gaba",
+      "class": "08 CNU-MGE GABA"
+    },
+    {
+      "supertype": "0237 STR Lhx8 Gaba_2",
+      "subclass": "055 STR Lhx8 Gaba",
+      "class": "08 CNU-MGE GABA"
+    },
+    {
+      "supertype": "0238 Sst Chodl Gaba_1",
+      "subclass": "056 Sst Chodl Gaba",
+      "class": "08 CNU-MGE GABA"
+    },
+    {
+      "supertype": "0239 Sst Chodl Gaba_2",
+      "subclass": "056 Sst Chodl Gaba",
+      "class": "08 CNU-MGE GABA"
+    },
+    {
+      "supertype": "0241 Sst Chodl Gaba_4",
+      "subclass": "056 Sst Chodl Gaba",
+      "class": "08 CNU-MGE GABA"
+    },
+    {
+      "supertype": "0242 Sst Chodl Gaba_5",
+      "subclass": "056 Sst Chodl Gaba",
+      "class": "08 CNU-MGE GABA"
+    },
+    {
+      "supertype": "0244 NDB-SI-MA-STRv Lhx8 Gaba_1",
+      "subclass": "057 NDB-SI-MA-STRv Lhx8 Gaba",
+      "class": "08 CNU-MGE GABA"
+    },
+    {
+      "supertype": "0253 NDB-SI-MA-STRv Lhx8 Gaba_10",
+      "subclass": "057 NDB-SI-MA-STRv Lhx8 Gaba",
+      "class": "08 CNU-MGE GABA"
+    },
+    {
+      "supertype": "0255 NDB-SI-MA-STRv Lhx8 Gaba_12",
+      "subclass": "057 NDB-SI-MA-STRv Lhx8 Gaba",
+      "class": "08 CNU-MGE GABA"
+    },
+    {
+      "supertype": "0260 PAL-STR Gaba-Chol_2",
+      "subclass": "058 PAL-STR Gaba-Chol",
+      "class": "08 CNU-MGE GABA"
+    },
+    {
+      "supertype": "0264 OT D3 Folh1 Gaba_3",
+      "subclass": "060 OT D3 Folh1 Gaba",
+      "class": "09 CNU-LGE GABA"
+    },
+    {
+      "supertype": "0267 STR D1 Gaba_3",
+      "subclass": "061 STR D1 Gaba",
+      "class": "09 CNU-LGE GABA"
+    },
+    {
+      "supertype": "0268 STR D1 Gaba_4",
+      "subclass": "061 STR D1 Gaba",
+      "class": "09 CNU-LGE GABA"
+    },
+    {
+      "supertype": "0269 STR D1 Gaba_5",
+      "subclass": "061 STR D1 Gaba",
+      "class": "09 CNU-LGE GABA"
+    },
+    {
+      "supertype": "0270 STR D1 Gaba_6",
+      "subclass": "061 STR D1 Gaba",
+      "class": "09 CNU-LGE GABA"
+    },
+    {
+      "supertype": "0271 STR D1 Gaba_7",
+      "subclass": "061 STR D1 Gaba",
+      "class": "09 CNU-LGE GABA"
+    },
+    {
+      "supertype": "0273 STR D1 Gaba_9",
+      "subclass": "061 STR D1 Gaba",
+      "class": "09 CNU-LGE GABA"
+    },
+    {
+      "supertype": "0274 STR D2 Gaba_1",
+      "subclass": "062 STR D2 Gaba",
+      "class": "09 CNU-LGE GABA"
+    },
+    {
+      "supertype": "0275 STR D2 Gaba_2",
+      "subclass": "062 STR D2 Gaba",
+      "class": "09 CNU-LGE GABA"
+    },
+    {
+      "supertype": "0276 STR D2 Gaba_3",
+      "subclass": "062 STR D2 Gaba",
+      "class": "09 CNU-LGE GABA"
+    },
+    {
+      "supertype": "0277 STR D2 Gaba_4",
+      "subclass": "062 STR D2 Gaba",
+      "class": "09 CNU-LGE GABA"
+    },
+    {
+      "supertype": "0279 STR D2 Gaba_6",
+      "subclass": "062 STR D2 Gaba",
+      "class": "09 CNU-LGE GABA"
+    },
+    {
+      "supertype": "0281 STR D1 Sema5a Gaba_1",
+      "subclass": "063 STR D1 Sema5a Gaba",
+      "class": "09 CNU-LGE GABA"
+    },
+    {
+      "supertype": "0282 STR D1 Sema5a Gaba_2",
+      "subclass": "063 STR D1 Sema5a Gaba",
+      "class": "09 CNU-LGE GABA"
+    },
+    {
+      "supertype": "0283 STR D1 Sema5a Gaba_3",
+      "subclass": "063 STR D1 Sema5a Gaba",
+      "class": "09 CNU-LGE GABA"
+    },
+    {
+      "supertype": "0284 STR D1 Sema5a Gaba_4",
+      "subclass": "063 STR D1 Sema5a Gaba",
+      "class": "09 CNU-LGE GABA"
+    },
+    {
+      "supertype": "0285 STR-PAL Chst9 Gaba_1",
+      "subclass": "064 STR-PAL Chst9 Gaba",
+      "class": "09 CNU-LGE GABA"
+    },
+    {
+      "supertype": "0286 STR-PAL Chst9 Gaba_2",
+      "subclass": "064 STR-PAL Chst9 Gaba",
+      "class": "09 CNU-LGE GABA"
+    },
+    {
+      "supertype": "0287 STR-PAL Chst9 Gaba_3",
+      "subclass": "064 STR-PAL Chst9 Gaba",
+      "class": "09 CNU-LGE GABA"
+    },
+    {
+      "supertype": "0288 STR-PAL Chst9 Gaba_4",
+      "subclass": "064 STR-PAL Chst9 Gaba",
+      "class": "09 CNU-LGE GABA"
+    },
+    {
+      "supertype": "0289 STR-PAL Chst9 Gaba_5",
+      "subclass": "064 STR-PAL Chst9 Gaba",
+      "class": "09 CNU-LGE GABA"
+    },
+    {
+      "supertype": "0290 IA Mgp Gaba_1",
+      "subclass": "065 IA Mgp Gaba",
+      "class": "09 CNU-LGE GABA"
+    },
+    {
+      "supertype": "0291 IA Mgp Gaba_2",
+      "subclass": "065 IA Mgp Gaba",
+      "class": "09 CNU-LGE GABA"
+    },
+    {
+      "supertype": "0292 IA Mgp Gaba_3",
+      "subclass": "065 IA Mgp Gaba",
+      "class": "09 CNU-LGE GABA"
+    },
+    {
+      "supertype": "0293 IA Mgp Gaba_4",
+      "subclass": "065 IA Mgp Gaba",
+      "class": "09 CNU-LGE GABA"
+    },
+    {
+      "supertype": "0294 IA Mgp Gaba_5",
+      "subclass": "065 IA Mgp Gaba",
+      "class": "09 CNU-LGE GABA"
+    },
+    {
+      "supertype": "0295 NDB-SI-ant Prdm12 Gaba_1",
+      "subclass": "066 NDB-SI-ant Prdm12 Gaba",
+      "class": "11 CNU-HYa GABA"
+    },
+    {
+      "supertype": "0296 NDB-SI-ant Prdm12 Gaba_2",
+      "subclass": "066 NDB-SI-ant Prdm12 Gaba",
+      "class": "11 CNU-HYa GABA"
+    },
+    {
+      "supertype": "0297 NDB-SI-ant Prdm12 Gaba_3",
+      "subclass": "066 NDB-SI-ant Prdm12 Gaba",
+      "class": "11 CNU-HYa GABA"
+    },
+    {
+      "supertype": "0300 LSX Sall3 Pax6 Gaba_2",
+      "subclass": "067 LSX Sall3 Pax6 Gaba",
+      "class": "10 LSX GABA"
+    },
+    {
+      "supertype": "0317 LSX Prdm12 Slit2 Gaba_1",
+      "subclass": "070 LSX Prdm12 Slit2 Gaba",
+      "class": "10 LSX GABA"
+    },
+    {
+      "supertype": "0326 LSX Prdm12 Zeb2 Gaba_1",
+      "subclass": "071 LSX Prdm12 Zeb2 Gaba",
+      "class": "10 LSX GABA"
+    },
+    {
+      "supertype": "0327 LSX Prdm12 Zeb2 Gaba_2",
+      "subclass": "071 LSX Prdm12 Zeb2 Gaba",
+      "class": "10 LSX GABA"
+    },
+    {
+      "supertype": "0328 LSX Prdm12 Zeb2 Gaba_3",
+      "subclass": "071 LSX Prdm12 Zeb2 Gaba",
+      "class": "10 LSX GABA"
+    },
+    {
+      "supertype": "0336 LSX Sall3 Lmo1 Gaba_6",
+      "subclass": "072 LSX Sall3 Lmo1 Gaba",
+      "class": "10 LSX GABA"
+    },
+    {
+      "supertype": "0340 MEA-BST Sox6 Gaba_4",
+      "subclass": "073 MEA-BST Sox6 Gaba",
+      "class": "11 CNU-HYa GABA"
+    },
+    {
+      "supertype": "0345 MEA-BST Sox6 Gaba_9",
+      "subclass": "073 MEA-BST Sox6 Gaba",
+      "class": "11 CNU-HYa GABA"
+    },
+    {
+      "supertype": "0349 MEA-BST Lhx6 Sp9 Gaba_3",
+      "subclass": "074 MEA-BST Lhx6 Sp9 Gaba",
+      "class": "11 CNU-HYa GABA"
+    },
+    {
+      "supertype": "0352 MEA-BST Lhx6 Sp9 Gaba_6",
+      "subclass": "074 MEA-BST Lhx6 Sp9 Gaba",
+      "class": "11 CNU-HYa GABA"
+    },
+    {
+      "supertype": "0355 MEA-BST Lhx6 Nr2e1 Gaba_2",
+      "subclass": "075 MEA-BST Lhx6 Nr2e1 Gaba",
+      "class": "11 CNU-HYa GABA"
+    },
+    {
+      "supertype": "0374 CEA-AAA-BST Six3 Sp9 Gaba_2",
+      "subclass": "080 CEA-AAA-BST Six3 Sp9 Gaba",
+      "class": "11 CNU-HYa GABA"
+    },
+    {
+      "supertype": "0376 CEA-AAA-BST Six3 Sp9 Gaba_4",
+      "subclass": "080 CEA-AAA-BST Six3 Sp9 Gaba",
+      "class": "11 CNU-HYa GABA"
+    },
+    {
+      "supertype": "0380 CEA-AAA-BST Six3 Sp9 Gaba_8",
+      "subclass": "080 CEA-AAA-BST Six3 Sp9 Gaba",
+      "class": "11 CNU-HYa GABA"
+    },
+    {
+      "supertype": "0386 CEA-BST Ebf1 Pdyn Gaba_3",
+      "subclass": "082 CEA-BST Ebf1 Pdyn Gaba",
+      "class": "11 CNU-HYa GABA"
+    },
+    {
+      "supertype": "0436 SCH Six6 Cdc14a Gaba_1",
+      "subclass": "094 SCH Six6 Cdc14a Gaba",
+      "class": "12 HY GABA"
+    },
+    {
+      "supertype": "0437 SCH Six6 Cdc14a Gaba_2",
+      "subclass": "094 SCH Six6 Cdc14a Gaba",
+      "class": "12 HY GABA"
+    },
+    {
+      "supertype": "0439 DMH Prdm13 Gaba_1",
+      "subclass": "095 DMH Prdm13 Gaba",
+      "class": "12 HY GABA"
+    },
+    {
+      "supertype": "0440 DMH Prdm13 Gaba_2",
+      "subclass": "095 DMH Prdm13 Gaba",
+      "class": "12 HY GABA"
+    },
+    {
+      "supertype": "0442 PVHd-SBPV Six3 Prox1 Gaba_1",
+      "subclass": "097 PVHd-SBPV Six3 Prox1 Gaba",
+      "class": "12 HY GABA"
+    },
+    {
+      "supertype": "0444 PVHd-SBPV Six3 Prox1 Gaba_3",
+      "subclass": "097 PVHd-SBPV Six3 Prox1 Gaba",
+      "class": "12 HY GABA"
+    },
+    {
+      "supertype": "0456 AHN Onecut3 Gaba_1",
+      "subclass": "100 AHN Onecut3 Gaba",
+      "class": "12 HY GABA"
+    },
+    {
+      "supertype": "0466 ZI Pax6 Gaba_8",
+      "subclass": "101 ZI Pax6 Gaba",
+      "class": "12 HY GABA"
+    },
+    {
+      "supertype": "0501 BST-po Iigp1 Glut_1",
+      "subclass": "110 BST-po Iigp1 Glut",
+      "class": "13 CNU-HYa Glut"
+    },
+    {
+      "supertype": "0505 MEA-COA-BMA Ccdc42 Glut_1",
+      "subclass": "113 MEA-COA-BMA Ccdc42 Glut",
+      "class": "13 CNU-HYa Glut"
+    },
+    {
+      "supertype": "0506 MEA-COA-BMA Ccdc42 Glut_2",
+      "subclass": "113 MEA-COA-BMA Ccdc42 Glut",
+      "class": "13 CNU-HYa Glut"
+    },
+    {
+      "supertype": "0507 MEA-COA-BMA Ccdc42 Glut_3",
+      "subclass": "113 MEA-COA-BMA Ccdc42 Glut",
+      "class": "13 CNU-HYa Glut"
+    },
+    {
+      "supertype": "0508 MEA-COA-BMA Ccdc42 Glut_4",
+      "subclass": "113 MEA-COA-BMA Ccdc42 Glut",
+      "class": "13 CNU-HYa Glut"
+    },
+    {
+      "supertype": "0509 COAa-PAA-MEA Barhl2 Glut_1",
+      "subclass": "114 COAa-PAA-MEA Barhl2 Glut",
+      "class": "13 CNU-HYa Glut"
+    },
+    {
+      "supertype": "0510 COAa-PAA-MEA Barhl2 Glut_2",
+      "subclass": "114 COAa-PAA-MEA Barhl2 Glut",
+      "class": "13 CNU-HYa Glut"
+    },
+    {
+      "supertype": "0511 COAa-PAA-MEA Barhl2 Glut_3",
+      "subclass": "114 COAa-PAA-MEA Barhl2 Glut",
+      "class": "13 CNU-HYa Glut"
+    },
+    {
+      "supertype": "0512 COAa-PAA-MEA Barhl2 Glut_4",
+      "subclass": "114 COAa-PAA-MEA Barhl2 Glut",
+      "class": "13 CNU-HYa Glut"
+    },
+    {
+      "supertype": "0513 COAa-PAA-MEA Barhl2 Glut_5",
+      "subclass": "114 COAa-PAA-MEA Barhl2 Glut",
+      "class": "13 CNU-HYa Glut"
+    },
+    {
+      "supertype": "0514 COAa-PAA-MEA Barhl2 Glut_6",
+      "subclass": "114 COAa-PAA-MEA Barhl2 Glut",
+      "class": "13 CNU-HYa Glut"
+    },
+    {
+      "supertype": "0518 MS-SF Bsx Glut_1",
+      "subclass": "115 MS-SF Bsx Glut",
+      "class": "13 CNU-HYa Glut"
+    },
+    {
+      "supertype": "0528 ADP-MPO Trp73 Glut_2",
+      "subclass": "118 ADP-MPO Trp73 Glut",
+      "class": "13 CNU-HYa Glut"
+    },
+    {
+      "supertype": "0541 MEA-BST Otp Zic2 Glut_3",
+      "subclass": "121 MEA-BST Otp Zic2 Glut",
+      "class": "13 CNU-HYa Glut"
+    },
+    {
+      "supertype": "0565 VMH Fezf1 Glut_3",
+      "subclass": "128 VMH Fezf1 Glut",
+      "class": "14 HY Glut"
+    },
+    {
+      "supertype": "0567 VMH Nr5a1 Glut_2",
+      "subclass": "129 VMH Nr5a1 Glut",
+      "class": "14 HY Glut"
+    },
+    {
+      "supertype": "0631 MM Foxb1 Glut_2",
+      "subclass": "144 MM Foxb1 Glut",
+      "class": "16 HY MM Glut"
+    },
+    {
+      "supertype": "0703 APN C1ql4 Glut_1",
+      "subclass": "164 APN C1ql4 Glut",
+      "class": "19 MB Glut"
+    },
+    {
+      "supertype": "0758 SC Bnc2 Glut_3",
+      "subclass": "175 SC Bnc2 Glut",
+      "class": "19 MB Glut"
+    },
+    {
+      "supertype": "0764 SCig-an-PPT Foxb1 Glut_1",
+      "subclass": "177 SCig-an-PPT Foxb1 Glut",
+      "class": "19 MB Glut"
+    },
+    {
+      "supertype": "0785 SCsg Pde5a Glut_1",
+      "subclass": "187 SCsg Pde5a Glut",
+      "class": "19 MB Glut"
+    },
+    {
+      "supertype": "0786 SCsg Pde5a Glut_2",
+      "subclass": "187 SCsg Pde5a Glut",
+      "class": "19 MB Glut"
+    },
+    {
+      "supertype": "0787 SCsg Pde5a Glut_3",
+      "subclass": "187 SCsg Pde5a Glut",
+      "class": "19 MB Glut"
+    },
+    {
+      "supertype": "0806 SNr Six3 Gaba_1",
+      "subclass": "197 SNr Six3 Gaba",
+      "class": "20 MB GABA"
+    },
+    {
+      "supertype": "0838 LGv-SPFp-SPFm Nkx2-2 Tcf7l2 Gaba_5",
+      "subclass": "203 LGv-SPFp-SPFm Nkx2-2 Tcf7l2 Gaba",
+      "class": "20 MB GABA"
+    },
+    {
+      "supertype": "0841 SC Otx2 Gcnt4 Gaba_1",
+      "subclass": "204 SC Otx2 Gcnt4 Gaba",
+      "class": "20 MB GABA"
+    },
+    {
+      "supertype": "0842 SC Otx2 Gcnt4 Gaba_2",
+      "subclass": "204 SC Otx2 Gcnt4 Gaba",
+      "class": "20 MB GABA"
+    },
+    {
+      "supertype": "0843 SC-PAG Lef1 Emx2 Gaba_1",
+      "subclass": "205 SC-PAG Lef1 Emx2 Gaba",
+      "class": "20 MB GABA"
+    },
+    {
+      "supertype": "0852 SCs Dmbx1 Gaba_1",
+      "subclass": "207 SCs Dmbx1 Gaba",
+      "class": "20 MB GABA"
+    },
+    {
+      "supertype": "0853 SCs Dmbx1 Gaba_2",
+      "subclass": "207 SCs Dmbx1 Gaba",
+      "class": "20 MB GABA"
+    },
+    {
+      "supertype": "0856 SCs Dmbx1 Gaba_5",
+      "subclass": "207 SCs Dmbx1 Gaba",
+      "class": "20 MB GABA"
+    },
+    {
+      "supertype": "0857 SC Lef1 Otx2 Gaba_1",
+      "subclass": "208 SC Lef1 Otx2 Gaba",
+      "class": "20 MB GABA"
+    },
+    {
+      "supertype": "0858 SC Lef1 Otx2 Gaba_2",
+      "subclass": "208 SC Lef1 Otx2 Gaba",
+      "class": "20 MB GABA"
+    },
+    {
+      "supertype": "0860 SCs Pax7 Nfia Gaba_2",
+      "subclass": "209 SCs Pax7 Nfia Gaba",
+      "class": "20 MB GABA"
+    },
+    {
+      "supertype": "0861 SCs Pax7 Nfia Gaba_3",
+      "subclass": "209 SCs Pax7 Nfia Gaba",
+      "class": "20 MB GABA"
+    },
+    {
+      "supertype": "0868 SC Tnnt1 Gli3 Gaba_2",
+      "subclass": "211 SC Tnnt1 Gli3 Gaba",
+      "class": "20 MB GABA"
+    },
+    {
+      "supertype": "0870 SCs Lef1 Gli3 Gaba_2",
+      "subclass": "212 SCs Lef1 Gli3 Gaba",
+      "class": "20 MB GABA"
+    },
+    {
+      "supertype": "0872 SCsg Gabrr2 Gaba_1",
+      "subclass": "213 SCsg Gabrr2 Gaba",
+      "class": "20 MB GABA"
+    },
+    {
+      "supertype": "0873 SCsg Gabrr2 Gaba_2",
+      "subclass": "213 SCsg Gabrr2 Gaba",
+      "class": "20 MB GABA"
+    },
+    {
+      "supertype": "0874 SCsg Gabrr2 Gaba_3",
+      "subclass": "213 SCsg Gabrr2 Gaba",
+      "class": "20 MB GABA"
+    },
+    {
+      "supertype": "0875 SCsg Gabrr2 Gaba_4",
+      "subclass": "213 SCsg Gabrr2 Gaba",
+      "class": "20 MB GABA"
+    },
+    {
+      "supertype": "0876 SCsg Gabrr2 Gaba_5",
+      "subclass": "213 SCsg Gabrr2 Gaba",
+      "class": "20 MB GABA"
+    },
+    {
+      "supertype": "0921 PB Evx2 Glut_8",
+      "subclass": "222 PB Evx2 Glut",
+      "class": "23 P Glut"
+    },
+    {
+      "supertype": "1019 SPVC Mafa Glut_2",
+      "subclass": "256 SPVC Mafa Glut",
+      "class": "24 MY Glut"
+    },
+    {
+      "supertype": "1030 Pineal Crx Glut_1",
+      "subclass": "262 Pineal Crx Glut",
+      "class": "25 Pineal Glut"
+    },
+    {
+      "supertype": "1076 NLL Gata3 Gly-Gaba_3",
+      "subclass": "278 NLL Gata3 Gly-Gaba",
+      "class": "26 P GABA"
+    },
+    {
+      "supertype": "1143 DCO Il22 Gly-Gaba_3",
+      "subclass": "308 DCO Il22 Gly-Gaba",
+      "class": "28 CB GABA"
+    },
+    {
+      "supertype": "1149 CBX MLI Megf11 Gaba_1",
+      "subclass": "311 CBX MLI Megf11 Gaba",
+      "class": "28 CB GABA"
+    },
+    {
+      "supertype": "1154 CB Granule Glut_1",
+      "subclass": "314 CB Granule Glut",
+      "class": "29 CB Glut"
+    },
+    {
+      "supertype": "1155 CB Granule Glut_2",
+      "subclass": "314 CB Granule Glut",
+      "class": "29 CB Glut"
+    },
+    {
+      "supertype": "1156 DCO UBC Glut_1",
+      "subclass": "315 DCO UBC Glut",
+      "class": "29 CB Glut"
+    },
+    {
+      "supertype": "1157 Bergmann NN_1",
+      "subclass": "316 Bergmann NN",
+      "class": "30 Astro-Epen"
+    },
+    {
+      "supertype": "1158 Astro-CB NN_1",
+      "subclass": "317 Astro-CB NN",
+      "class": "30 Astro-Epen"
+    },
+    {
+      "supertype": "1159 Astro-NT NN_1",
+      "subclass": "318 Astro-NT NN",
+      "class": "30 Astro-Epen"
+    },
+    {
+      "supertype": "1160 Astro-NT NN_2",
+      "subclass": "318 Astro-NT NN",
+      "class": "30 Astro-Epen"
+    },
+    {
+      "supertype": "1161 Astro-TE NN_1",
+      "subclass": "319 Astro-TE NN",
+      "class": "30 Astro-Epen"
+    },
+    {
+      "supertype": "1162 Astro-TE NN_2",
+      "subclass": "319 Astro-TE NN",
+      "class": "30 Astro-Epen"
+    },
+    {
+      "supertype": "1163 Astro-TE NN_3",
+      "subclass": "319 Astro-TE NN",
+      "class": "30 Astro-Epen"
+    },
+    {
+      "supertype": "1164 Astro-TE NN_4",
+      "subclass": "319 Astro-TE NN",
+      "class": "30 Astro-Epen"
+    },
+    {
+      "supertype": "1165 Astro-TE NN_5",
+      "subclass": "319 Astro-TE NN",
+      "class": "30 Astro-Epen"
+    },
+    {
+      "supertype": "1166 Astro-OLF NN_1",
+      "subclass": "320 Astro-OLF NN",
+      "class": "30 Astro-Epen"
+    },
+    {
+      "supertype": "1167 Astro-OLF NN_2",
+      "subclass": "320 Astro-OLF NN",
+      "class": "30 Astro-Epen"
+    },
+    {
+      "supertype": "1168 Astro-OLF NN_3",
+      "subclass": "320 Astro-OLF NN",
+      "class": "30 Astro-Epen"
+    },
+    {
+      "supertype": "1169 Astroependymal NN_1",
+      "subclass": "321 Astroependymal NN",
+      "class": "30 Astro-Epen"
+    },
+    {
+      "supertype": "1171 Astroependymal NN_3",
+      "subclass": "321 Astroependymal NN",
+      "class": "30 Astro-Epen"
+    },
+    {
+      "supertype": "1172 Tanycyte NN_1",
+      "subclass": "322 Tanycyte NN",
+      "class": "30 Astro-Epen"
+    },
+    {
+      "supertype": "1173 Tanycyte NN_2",
+      "subclass": "322 Tanycyte NN",
+      "class": "30 Astro-Epen"
+    },
+    {
+      "supertype": "1174 Tanycyte NN_3",
+      "subclass": "322 Tanycyte NN",
+      "class": "30 Astro-Epen"
+    },
+    {
+      "supertype": "1175 Ependymal NN_1",
+      "subclass": "323 Ependymal NN",
+      "class": "30 Astro-Epen"
+    },
+    {
+      "supertype": "1177 Hypendymal NN_1",
+      "subclass": "324 Hypendymal NN",
+      "class": "30 Astro-Epen"
+    },
+    {
+      "supertype": "1178 CHOR NN_1",
+      "subclass": "325 CHOR NN",
+      "class": "30 Astro-Epen"
+    },
+    {
+      "supertype": "1179 OPC NN_1",
+      "subclass": "326 OPC NN",
+      "class": "31 OPC-Oligo"
+    },
+    {
+      "supertype": "1180 OPC NN_2",
+      "subclass": "326 OPC NN",
+      "class": "31 OPC-Oligo"
+    },
+    {
+      "supertype": "1181 COP NN_1",
+      "subclass": "327 Oligo NN",
+      "class": "31 OPC-Oligo"
+    },
+    {
+      "supertype": "1182 NFOL NN_2",
+      "subclass": "327 Oligo NN",
+      "class": "31 OPC-Oligo"
+    },
+    {
+      "supertype": "1183 MFOL NN_3",
+      "subclass": "327 Oligo NN",
+      "class": "31 OPC-Oligo"
+    },
+    {
+      "supertype": "1184 MOL NN_4",
+      "subclass": "327 Oligo NN",
+      "class": "31 OPC-Oligo"
+    },
+    {
+      "supertype": "1185 OEC NN_1",
+      "subclass": "328 OEC NN",
+      "class": "32 OEC"
+    },
+    {
+      "supertype": "1186 ABC NN_1",
+      "subclass": "329 ABC NN",
+      "class": "33 Vascular"
+    },
+    {
+      "supertype": "1187 VLMC NN_1",
+      "subclass": "330 VLMC NN",
+      "class": "33 Vascular"
+    },
+    {
+      "supertype": "1188 VLMC NN_2",
+      "subclass": "330 VLMC NN",
+      "class": "33 Vascular"
+    },
+    {
+      "supertype": "1189 VLMC NN_3",
+      "subclass": "330 VLMC NN",
+      "class": "33 Vascular"
+    },
+    {
+      "supertype": "1190 VLMC NN_4",
+      "subclass": "330 VLMC NN",
+      "class": "33 Vascular"
+    },
+    {
+      "supertype": "1191 Peri NN_1",
+      "subclass": "331 Peri NN",
+      "class": "33 Vascular"
+    },
+    {
+      "supertype": "1192 SMC NN_1",
+      "subclass": "332 SMC NN",
+      "class": "33 Vascular"
+    },
+    {
+      "supertype": "1193 Endo NN_1",
+      "subclass": "333 Endo NN",
+      "class": "33 Vascular"
+    },
+    {
+      "supertype": "1194 Microglia NN_1",
+      "subclass": "334 Microglia NN",
+      "class": "34 Immune"
+    },
+    {
+      "supertype": "1195 BAM NN_1",
+      "subclass": "335 BAM NN",
+      "class": "34 Immune"
+    },
+    {
+      "supertype": "1196 Monocytes NN_1",
+      "subclass": "336 Monocytes NN",
+      "class": "34 Immune"
+    },
+    {
+      "supertype": "1197 DC NN_1",
+      "subclass": "337 DC NN",
+      "class": "34 Immune"
+    },
+    {
+      "supertype": "1198 B cells NN_1",
+      "subclass": "338 Lymphoid NN",
+      "class": "34 Immune"
+    },
+    {
+      "supertype": "1199 ILC NN_2",
+      "subclass": "338 Lymphoid NN",
+      "class": "34 Immune"
+    },
+    {
+      "supertype": "1200 NK cells NN_3",
+      "subclass": "338 Lymphoid NN",
+      "class": "34 Immune"
+    },
+    {
+      "supertype": "1201 T cells NN_4",
+      "subclass": "338 Lymphoid NN",
+      "class": "34 Immune"
+    }
+  ],
+  "anatomy": [
+    {
+      "structure": "ACAd",
+      "substructure": "ACAd1"
+    },
+    {
+      "structure": "ACAd",
+      "substructure": "ACAd2/3"
+    },
+    {
+      "structure": "ACAd",
+      "substructure": "ACAd5"
+    },
+    {
+      "structure": "ACAd",
+      "substructure": "ACAd6a"
+    },
+    {
+      "structure": "ACAd",
+      "substructure": "ACAd6b"
+    },
+    {
+      "structure": "ACAv",
+      "substructure": "ACAv1"
+    },
+    {
+      "structure": "ACAv",
+      "substructure": "ACAv2/3"
+    },
+    {
+      "structure": "ACAv",
+      "substructure": "ACAv5"
+    },
+    {
+      "structure": "ACAv",
+      "substructure": "ACAv6a"
+    },
+    {
+      "structure": "ACAv",
+      "substructure": "ACAv6b"
+    },
+    {
+      "structure": "AId",
+      "substructure": "AId1"
+    },
+    {
+      "structure": "AId",
+      "substructure": "AId2/3"
+    },
+    {
+      "structure": "AId",
+      "substructure": "AId5"
+    },
+    {
+      "structure": "AId",
+      "substructure": "AId6a"
+    },
+    {
+      "structure": "AId",
+      "substructure": "AId6b"
+    },
+    {
+      "structure": "AIp",
+      "substructure": "AIp1"
+    },
+    {
+      "structure": "AIp",
+      "substructure": "AIp2/3"
+    },
+    {
+      "structure": "AIp",
+      "substructure": "AIp5"
+    },
+    {
+      "structure": "AIp",
+      "substructure": "AIp6a"
+    },
+    {
+      "structure": "AIp",
+      "substructure": "AIp6b"
+    },
+    {
+      "structure": "AIv",
+      "substructure": "AIv1"
+    },
+    {
+      "structure": "AIv",
+      "substructure": "AIv2/3"
+    },
+    {
+      "structure": "AIv",
+      "substructure": "AIv5"
+    },
+    {
+      "structure": "AIv",
+      "substructure": "AIv6a"
+    },
+    {
+      "structure": "AIv",
+      "substructure": "AIv6b"
+    },
+    {
+      "structure": "AUDd",
+      "substructure": "AUDd1"
+    },
+    {
+      "structure": "AUDd",
+      "substructure": "AUDd2/3"
+    },
+    {
+      "structure": "AUDd",
+      "substructure": "AUDd4"
+    },
+    {
+      "structure": "AUDd",
+      "substructure": "AUDd5"
+    },
+    {
+      "structure": "AUDd",
+      "substructure": "AUDd6a"
+    },
+    {
+      "structure": "AUDd",
+      "substructure": "AUDd6b"
+    },
+    {
+      "structure": "AUDp",
+      "substructure": "AUDp1"
+    },
+    {
+      "structure": "AUDp",
+      "substructure": "AUDp2/3"
+    },
+    {
+      "structure": "AUDp",
+      "substructure": "AUDp4"
+    },
+    {
+      "structure": "AUDp",
+      "substructure": "AUDp5"
+    },
+    {
+      "structure": "AUDp",
+      "substructure": "AUDp6a"
+    },
+    {
+      "structure": "AUDp",
+      "substructure": "AUDp6b"
+    },
+    {
+      "structure": "AUDpo",
+      "substructure": "AUDpo1"
+    },
+    {
+      "structure": "AUDpo",
+      "substructure": "AUDpo2/3"
+    },
+    {
+      "structure": "AUDpo",
+      "substructure": "AUDpo4"
+    },
+    {
+      "structure": "AUDpo",
+      "substructure": "AUDpo5"
+    },
+    {
+      "structure": "AUDpo",
+      "substructure": "AUDpo6a"
+    },
+    {
+      "structure": "AUDpo",
+      "substructure": "AUDpo6b"
+    },
+    {
+      "structure": "AUDv",
+      "substructure": "AUDv1"
+    },
+    {
+      "structure": "AUDv",
+      "substructure": "AUDv2/3"
+    },
+    {
+      "structure": "AUDv",
+      "substructure": "AUDv4"
+    },
+    {
+      "structure": "AUDv",
+      "substructure": "AUDv5"
+    },
+    {
+      "structure": "AUDv",
+      "substructure": "AUDv6a"
+    },
+    {
+      "structure": "AUDv",
+      "substructure": "AUDv6b"
+    },
+    {
+      "structure": "ECT",
+      "substructure": "ECT1"
+    },
+    {
+      "structure": "ECT",
+      "substructure": "ECT2/3"
+    },
+    {
+      "structure": "ECT",
+      "substructure": "ECT5"
+    },
+    {
+      "structure": "ECT",
+      "substructure": "ECT6a"
+    },
+    {
+      "structure": "ECT",
+      "substructure": "ECT6b"
+    },
+    {
+      "structure": "FRP",
+      "substructure": "FRP2/3"
+    },
+    {
+      "structure": "FRP",
+      "substructure": "FRP5"
+    },
+    {
+      "structure": "FRP",
+      "substructure": "FRP6a"
+    },
+    {
+      "structure": "FRP",
+      "substructure": "FRP6b"
+    },
+    {
+      "structure": "GU",
+      "substructure": "GU1"
+    },
+    {
+      "structure": "GU",
+      "substructure": "GU2/3"
+    },
+    {
+      "structure": "GU",
+      "substructure": "GU4"
+    },
+    {
+      "structure": "GU",
+      "substructure": "GU5"
+    },
+    {
+      "structure": "GU",
+      "substructure": "GU6a"
+    },
+    {
+      "structure": "GU",
+      "substructure": "GU6b"
+    },
+    {
+      "structure": "ILA",
+      "substructure": "ILA1"
+    },
+    {
+      "structure": "ILA",
+      "substructure": "ILA2/3"
+    },
+    {
+      "structure": "ILA",
+      "substructure": "ILA5"
+    },
+    {
+      "structure": "ILA",
+      "substructure": "ILA6a"
+    },
+    {
+      "structure": "ILA",
+      "substructure": "ILA6b"
+    },
+    {
+      "structure": "MOp",
+      "substructure": "MOp1"
+    },
+    {
+      "structure": "MOp",
+      "substructure": "MOp2/3"
+    },
+    {
+      "structure": "MOp",
+      "substructure": "MOp5"
+    },
+    {
+      "structure": "MOp",
+      "substructure": "MOp6a"
+    },
+    {
+      "structure": "MOp",
+      "substructure": "MOp6b"
+    },
+    {
+      "structure": "MOs",
+      "substructure": "MOs1"
+    },
+    {
+      "structure": "MOs",
+      "substructure": "MOs2/3"
+    },
+    {
+      "structure": "MOs",
+      "substructure": "MOs5"
+    },
+    {
+      "structure": "MOs",
+      "substructure": "MOs6a"
+    },
+    {
+      "structure": "MOs",
+      "substructure": "MOs6b"
+    },
+    {
+      "structure": "ORBl",
+      "substructure": "ORBl1"
+    },
+    {
+      "structure": "ORBl",
+      "substructure": "ORBl2/3"
+    },
+    {
+      "structure": "ORBl",
+      "substructure": "ORBl5"
+    },
+    {
+      "structure": "ORBl",
+      "substructure": "ORBl6a"
+    },
+    {
+      "structure": "ORBl",
+      "substructure": "ORBl6b"
+    },
+    {
+      "structure": "ORBm",
+      "substructure": "ORBm1"
+    },
+    {
+      "structure": "ORBm",
+      "substructure": "ORBm2/3"
+    },
+    {
+      "structure": "ORBm",
+      "substructure": "ORBm5"
+    },
+    {
+      "structure": "ORBm",
+      "substructure": "ORBm6a"
+    },
+    {
+      "structure": "ORBm",
+      "substructure": "ORBm6b"
+    },
+    {
+      "structure": "ORBvl",
+      "substructure": "ORBvl1"
+    },
+    {
+      "structure": "ORBvl",
+      "substructure": "ORBvl2/3"
+    },
+    {
+      "structure": "ORBvl",
+      "substructure": "ORBvl5"
+    },
+    {
+      "structure": "ORBvl",
+      "substructure": "ORBvl6a"
+    },
+    {
+      "structure": "ORBvl",
+      "substructure": "ORBvl6b"
+    },
+    {
+      "structure": "PERI",
+      "substructure": "PERI1"
+    },
+    {
+      "structure": "PERI",
+      "substructure": "PERI2/3"
+    },
+    {
+      "structure": "PERI",
+      "substructure": "PERI5"
+    },
+    {
+      "structure": "PERI",
+      "substructure": "PERI6a"
+    },
+    {
+      "structure": "PERI",
+      "substructure": "PERI6b"
+    },
+    {
+      "structure": "PL",
+      "substructure": "PL1"
+    },
+    {
+      "structure": "PL",
+      "substructure": "PL2/3"
+    },
+    {
+      "structure": "PL",
+      "substructure": "PL5"
+    },
+    {
+      "structure": "PL",
+      "substructure": "PL6a"
+    },
+    {
+      "structure": "PL",
+      "substructure": "PL6b"
+    },
+    {
+      "structure": "RSPagl",
+      "substructure": "RSPagl1"
+    },
+    {
+      "structure": "RSPagl",
+      "substructure": "RSPagl2/3"
+    },
+    {
+      "structure": "RSPagl",
+      "substructure": "RSPagl5"
+    },
+    {
+      "structure": "RSPagl",
+      "substructure": "RSPagl6a"
+    },
+    {
+      "structure": "RSPagl",
+      "substructure": "RSPagl6b"
+    },
+    {
+      "structure": "RSPd",
+      "substructure": "RSPd1"
+    },
+    {
+      "structure": "RSPd",
+      "substructure": "RSPd2/3"
+    },
+    {
+      "structure": "RSPd",
+      "substructure": "RSPd5"
+    },
+    {
+      "structure": "RSPd",
+      "substructure": "RSPd6a"
+    },
+    {
+      "structure": "RSPd",
+      "substructure": "RSPd6b"
+    },
+    {
+      "structure": "RSPv",
+      "substructure": "RSPv1"
+    },
+    {
+      "structure": "RSPv",
+      "substructure": "RSPv2/3"
+    },
+    {
+      "structure": "RSPv",
+      "substructure": "RSPv5"
+    },
+    {
+      "structure": "RSPv",
+      "substructure": "RSPv6a"
+    },
+    {
+      "structure": "RSPv",
+      "substructure": "RSPv6b"
+    },
+    {
+      "structure": "SSp-bfd",
+      "substructure": "SSp-bfd1"
+    },
+    {
+      "structure": "SSp-bfd",
+      "substructure": "SSp-bfd2/3"
+    },
+    {
+      "structure": "SSp-bfd",
+      "substructure": "SSp-bfd4"
+    },
+    {
+      "structure": "SSp-bfd",
+      "substructure": "SSp-bfd5"
+    },
+    {
+      "structure": "SSp-bfd",
+      "substructure": "SSp-bfd6a"
+    },
+    {
+      "structure": "SSp-bfd",
+      "substructure": "SSp-bfd6b"
+    },
+    {
+      "structure": "SSp-ll",
+      "substructure": "SSp-ll1"
+    },
+    {
+      "structure": "SSp-ll",
+      "substructure": "SSp-ll2/3"
+    },
+    {
+      "structure": "SSp-ll",
+      "substructure": "SSp-ll4"
+    },
+    {
+      "structure": "SSp-ll",
+      "substructure": "SSp-ll5"
+    },
+    {
+      "structure": "SSp-ll",
+      "substructure": "SSp-ll6a"
+    },
+    {
+      "structure": "SSp-ll",
+      "substructure": "SSp-ll6b"
+    },
+    {
+      "structure": "SSp-m",
+      "substructure": "SSp-m1"
+    },
+    {
+      "structure": "SSp-m",
+      "substructure": "SSp-m2/3"
+    },
+    {
+      "structure": "SSp-m",
+      "substructure": "SSp-m4"
+    },
+    {
+      "structure": "SSp-m",
+      "substructure": "SSp-m5"
+    },
+    {
+      "structure": "SSp-m",
+      "substructure": "SSp-m6a"
+    },
+    {
+      "structure": "SSp-m",
+      "substructure": "SSp-m6b"
+    },
+    {
+      "structure": "SSp-n",
+      "substructure": "SSp-n1"
+    },
+    {
+      "structure": "SSp-n",
+      "substructure": "SSp-n2/3"
+    },
+    {
+      "structure": "SSp-n",
+      "substructure": "SSp-n4"
+    },
+    {
+      "structure": "SSp-n",
+      "substructure": "SSp-n5"
+    },
+    {
+      "structure": "SSp-n",
+      "substructure": "SSp-n6a"
+    },
+    {
+      "structure": "SSp-n",
+      "substructure": "SSp-n6b"
+    },
+    {
+      "structure": "SSp-tr",
+      "substructure": "SSp-tr1"
+    },
+    {
+      "structure": "SSp-tr",
+      "substructure": "SSp-tr2/3"
+    },
+    {
+      "structure": "SSp-tr",
+      "substructure": "SSp-tr4"
+    },
+    {
+      "structure": "SSp-tr",
+      "substructure": "SSp-tr5"
+    },
+    {
+      "structure": "SSp-tr",
+      "substructure": "SSp-tr6a"
+    },
+    {
+      "structure": "SSp-tr",
+      "substructure": "SSp-tr6b"
+    },
+    {
+      "structure": "SSp-ul",
+      "substructure": "SSp-ul1"
+    },
+    {
+      "structure": "SSp-ul",
+      "substructure": "SSp-ul2/3"
+    },
+    {
+      "structure": "SSp-ul",
+      "substructure": "SSp-ul4"
+    },
+    {
+      "structure": "SSp-ul",
+      "substructure": "SSp-ul5"
+    },
+    {
+      "structure": "SSp-ul",
+      "substructure": "SSp-ul6a"
+    },
+    {
+      "structure": "SSp-ul",
+      "substructure": "SSp-ul6b"
+    },
+    {
+      "structure": "SSp-un",
+      "substructure": "SSp-un1"
+    },
+    {
+      "structure": "SSp-un",
+      "substructure": "SSp-un2/3"
+    },
+    {
+      "structure": "SSp-un",
+      "substructure": "SSp-un4"
+    },
+    {
+      "structure": "SSp-un",
+      "substructure": "SSp-un5"
+    },
+    {
+      "structure": "SSp-un",
+      "substructure": "SSp-un6a"
+    },
+    {
+      "structure": "SSp-un",
+      "substructure": "SSp-un6b"
+    },
+    {
+      "structure": "SSs",
+      "substructure": "SSs1"
+    },
+    {
+      "structure": "SSs",
+      "substructure": "SSs2/3"
+    },
+    {
+      "structure": "SSs",
+      "substructure": "SSs4"
+    },
+    {
+      "structure": "SSs",
+      "substructure": "SSs5"
+    },
+    {
+      "structure": "SSs",
+      "substructure": "SSs6a"
+    },
+    {
+      "structure": "SSs",
+      "substructure": "SSs6b"
+    },
+    {
+      "structure": "TEa",
+      "substructure": "TEa1"
+    },
+    {
+      "structure": "TEa",
+      "substructure": "TEa2/3"
+    },
+    {
+      "structure": "TEa",
+      "substructure": "TEa4"
+    },
+    {
+      "structure": "TEa",
+      "substructure": "TEa5"
+    },
+    {
+      "structure": "TEa",
+      "substructure": "TEa6a"
+    },
+    {
+      "structure": "TEa",
+      "substructure": "TEa6b"
+    },
+    {
+      "structure": "VISC",
+      "substructure": "VISC1"
+    },
+    {
+      "structure": "VISC",
+      "substructure": "VISC2/3"
+    },
+    {
+      "structure": "VISC",
+      "substructure": "VISC4"
+    },
+    {
+      "structure": "VISC",
+      "substructure": "VISC5"
+    },
+    {
+      "structure": "VISC",
+      "substructure": "VISC6a"
+    },
+    {
+      "structure": "VISC",
+      "substructure": "VISC6b"
+    },
+    {
+      "structure": "VISa",
+      "substructure": "VISa1"
+    },
+    {
+      "structure": "VISa",
+      "substructure": "VISa2/3"
+    },
+    {
+      "structure": "VISa",
+      "substructure": "VISa4"
+    },
+    {
+      "structure": "VISa",
+      "substructure": "VISa5"
+    },
+    {
+      "structure": "VISa",
+      "substructure": "VISa6a"
+    },
+    {
+      "structure": "VISa",
+      "substructure": "VISa6b"
+    },
+    {
+      "structure": "VISal",
+      "substructure": "VISal1"
+    },
+    {
+      "structure": "VISal",
+      "substructure": "VISal2/3"
+    },
+    {
+      "structure": "VISal",
+      "substructure": "VISal4"
+    },
+    {
+      "structure": "VISal",
+      "substructure": "VISal5"
+    },
+    {
+      "structure": "VISal",
+      "substructure": "VISal6a"
+    },
+    {
+      "structure": "VISal",
+      "substructure": "VISal6b"
+    },
+    {
+      "structure": "VISam",
+      "substructure": "VISam1"
+    },
+    {
+      "structure": "VISam",
+      "substructure": "VISam2/3"
+    },
+    {
+      "structure": "VISam",
+      "substructure": "VISam4"
+    },
+    {
+      "structure": "VISam",
+      "substructure": "VISam5"
+    },
+    {
+      "structure": "VISam",
+      "substructure": "VISam6a"
+    },
+    {
+      "structure": "VISam",
+      "substructure": "VISam6b"
+    },
+    {
+      "structure": "VISl",
+      "substructure": "VISl1"
+    },
+    {
+      "structure": "VISl",
+      "substructure": "VISl2/3"
+    },
+    {
+      "structure": "VISl",
+      "substructure": "VISl4"
+    },
+    {
+      "structure": "VISl",
+      "substructure": "VISl5"
+    },
+    {
+      "structure": "VISl",
+      "substructure": "VISl6a"
+    },
+    {
+      "structure": "VISl",
+      "substructure": "VISl6b"
+    },
+    {
+      "structure": "VISli",
+      "substructure": "VISli1"
+    },
+    {
+      "structure": "VISli",
+      "substructure": "VISli2/3"
+    },
+    {
+      "structure": "VISli",
+      "substructure": "VISli4"
+    },
+    {
+      "structure": "VISli",
+      "substructure": "VISli5"
+    },
+    {
+      "structure": "VISli",
+      "substructure": "VISli6a"
+    },
+    {
+      "structure": "VISli",
+      "substructure": "VISli6b"
+    },
+    {
+      "structure": "VISp",
+      "substructure": "VISp1"
+    },
+    {
+      "structure": "VISp",
+      "substructure": "VISp2/3"
+    },
+    {
+      "structure": "VISp",
+      "substructure": "VISp4"
+    },
+    {
+      "structure": "VISp",
+      "substructure": "VISp5"
+    },
+    {
+      "structure": "VISp",
+      "substructure": "VISp6a"
+    },
+    {
+      "structure": "VISp",
+      "substructure": "VISp6b"
+    },
+    {
+      "structure": "VISpl",
+      "substructure": "VISpl1"
+    },
+    {
+      "structure": "VISpl",
+      "substructure": "VISpl2/3"
+    },
+    {
+      "structure": "VISpl",
+      "substructure": "VISpl4"
+    },
+    {
+      "structure": "VISpl",
+      "substructure": "VISpl5"
+    },
+    {
+      "structure": "VISpl",
+      "substructure": "VISpl6a"
+    },
+    {
+      "structure": "VISpl",
+      "substructure": "VISpl6b"
+    },
+    {
+      "structure": "VISpm",
+      "substructure": "VISpm1"
+    },
+    {
+      "structure": "VISpm",
+      "substructure": "VISpm2/3"
+    },
+    {
+      "structure": "VISpm",
+      "substructure": "VISpm4"
+    },
+    {
+      "structure": "VISpm",
+      "substructure": "VISpm5"
+    },
+    {
+      "structure": "VISpm",
+      "substructure": "VISpm6a"
+    },
+    {
+      "structure": "VISpm",
+      "substructure": "VISpm6b"
+    },
+    {
+      "structure": "VISpor",
+      "substructure": "VISpor1"
+    },
+    {
+      "structure": "VISpor",
+      "substructure": "VISpor2/3"
+    },
+    {
+      "structure": "VISpor",
+      "substructure": "VISpor4"
+    },
+    {
+      "structure": "VISpor",
+      "substructure": "VISpor5"
+    },
+    {
+      "structure": "VISpor",
+      "substructure": "VISpor6a"
+    },
+    {
+      "structure": "VISpor",
+      "substructure": "VISpor6b"
+    },
+    {
+      "structure": "VISrl",
+      "substructure": "VISrl1"
+    },
+    {
+      "structure": "VISrl",
+      "substructure": "VISrl2/3"
+    },
+    {
+      "structure": "VISrl",
+      "substructure": "VISrl4"
+    },
+    {
+      "structure": "VISrl",
+      "substructure": "VISrl5"
+    },
+    {
+      "structure": "VISrl",
+      "substructure": "VISrl6a"
+    },
+    {
+      "structure": "VISrl",
+      "substructure": "VISrl6b"
+    }
+  ],
+  "taxonomy": "Allen Brain Cell Atlas published supertype/subclass/class",
+  "anatomy_definition": "CCF Isocortex structure and substructure"
+}

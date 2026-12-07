@@ -1,0 +1,16 @@
+{
+  "task": "histology-wsi-expression-prediction",
+  "hosting": "build_script",
+  "github_repo": "",
+  "release_tag": "",
+  "full_data_size": "2.86 GB",
+  "data_license": "CC-BY-NC-SA-4.0 (HEST-1k); Apache-2.0 (Hibou-B and timm weights)",
+  "source_urls": [
+    "https://huggingface.co/datasets/MahmoodLab/hest",
+    "https://huggingface.co/histai/hibou-b",
+    "https://huggingface.co/timm/resnet50.a1_in1k",
+    "https://huggingface.co/timm/vit_base_patch16_224.augreg_in21k"
+  ],
+  "files": [],
+  "note": "Source-built dataset: raw files are not hosted in Git or GitHub Releases; run the local build script."
+}

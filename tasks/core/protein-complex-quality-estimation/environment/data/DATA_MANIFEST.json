@@ -1,0 +1,36 @@
+{
+  "task": "protein-complex-quality-estimation",
+  "hosting": "github_release",
+  "github_repo": "Tencent-Hunyuan/HyBioBench",
+  "release_tag": "data-v1.0",
+  "full_data_size": "3.93 GB",
+  "data_license": "Etalab-2.0",
+  "source_urls": [
+    "https://entrepot.recherche.data.gouv.fr/dataverse/casp16mf"
+  ],
+  "files": [
+    {
+      "local_path": "environment/data/public_eval.tar.gz",
+      "size_bytes": 3928173286,
+      "sha256": "1cebc133fadee431c13620da4ab97daf9d2a7a05b12f12c0605f9ada719266a9",
+      "parts": [
+        {
+          "asset": "protein-complex-quality-estimation__public_eval.tar.gz.part00",
+          "size_bytes": 1887436800,
+          "sha256": "5b804e7f5b7515f0ec4b8932505ed0d130fde648daa7d51b505f675d0698be9a"
+        },
+        {
+          "asset": "protein-complex-quality-estimation__public_eval.tar.gz.part01",
+          "size_bytes": 1887436800,
+          "sha256": "6b46ffdea882c5c0bf178694886cb8f59262b09ff3aed0a5ba445ed7cecba646"
+        },
+        {
+          "asset": "protein-complex-quality-estimation__public_eval.tar.gz.part02",
+          "size_bytes": 153299686,
+          "sha256": "8a00384f4fdf6a4aa78d51b31a8b711d03d6ab5f390997696def055e49d9a109"
+        }
+      ]
+    }
+  ],
+  "note": "Complete SHA-256 manifest for GitHub Releases (Tencent-Hunyuan/HyBioBench tag data-v1.0)."
+}

@@ -1,0 +1,62 @@
+{
+  "license": "CC BY 4.0 (Zhuang-ABCA-1/2) + CC BY-NC 4.0 (MERFISH-C57BL6J-638850, WMB-taxonomy) + Allen Institute Terms of Use (Allen-CCF-2020)",
+  "bucket": "s3://allen-brain-cell-atlas",
+  "packages": [
+    {
+      "dataset": "Zhuang-ABCA-1",
+      "license": "CC BY 4.0",
+      "description_url": "https://alleninstitute.github.io/abc_atlas_access/descriptions/Zhuang-ABCA-1.html",
+      "s3_paths": [
+        "expression_matrices/Zhuang-ABCA-1/20230830/Zhuang-ABCA-1-raw.h5ad",
+        "metadata/Zhuang-ABCA-1/20231215/views/cell_metadata_with_cluster_annotation.csv",
+        "metadata/Zhuang-ABCA-1-CCF/20230830/ccf_coordinates.csv",
+        "metadata/Zhuang-ABCA-1/20231215/gene.csv"
+      ]
+    },
+    {
+      "dataset": "Zhuang-ABCA-2",
+      "license": "CC BY 4.0",
+      "description_url": "https://alleninstitute.github.io/abc_atlas_access/descriptions/Zhuang-ABCA-2.html",
+      "s3_paths": [
+        "expression_matrices/Zhuang-ABCA-2/20230830/Zhuang-ABCA-2-raw.h5ad",
+        "metadata/Zhuang-ABCA-2/20231215/views/cell_metadata_with_cluster_annotation.csv",
+        "metadata/Zhuang-ABCA-2-CCF/20230830/ccf_coordinates.csv",
+        "metadata/Zhuang-ABCA-2/20231215/gene.csv"
+      ]
+    },
+    {
+      "dataset": "MERFISH-C57BL6J-638850",
+      "license": "CC BY-NC 4.0",
+      "description_url": "https://alleninstitute.github.io/abc_atlas_access/descriptions/MERFISH-C57BL6J-638850.html",
+      "s3_paths": [
+        "expression_matrices/MERFISH-C57BL6J-638850/20230630/C57BL6J-638850-raw.h5ad",
+        "metadata/MERFISH-C57BL6J-638850-CCF/20231215/views/cell_metadata_with_parcellation_annotation.csv",
+        "metadata/MERFISH-C57BL6J-638850/20231215/gene.csv"
+      ]
+    },
+    {
+      "dataset": "Allen-CCF-2020",
+      "license": "Allen Institute Terms of Use",
+      "description_url": "https://alleninstitute.github.io/abc_atlas_access/descriptions/Allen-CCF-2020.html",
+      "s3_paths": [
+        "metadata/Allen-CCF-2020/20230630/views/parcellation_to_parcellation_term_membership_acronym.csv"
+      ]
+    },
+    {
+      "dataset": "WMB-taxonomy",
+      "license": "CC BY-NC 4.0",
+      "description_url": "https://alleninstitute.github.io/abc_atlas_access/descriptions/WMB-taxonomy.html",
+      "s3_paths": [
+        "metadata/WMB-taxonomy/20231215/views/cluster_to_cluster_annotation_membership_pivoted.csv"
+      ]
+    }
+  ],
+  "public_transform": [
+    "all raw rows and all genes retained in every selected section",
+    "opaque cell and section IDs",
+    "independent row permutations",
+    "within-section rigid/reflection transform of coordinates",
+    "no count rounding or precomputed features",
+    "CCF labels and label-derived metadata absent from test counts objects"
+  ]
+}

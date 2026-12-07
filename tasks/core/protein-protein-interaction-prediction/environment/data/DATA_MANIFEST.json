@@ -1,0 +1,43 @@
+{
+  "task": "protein-protein-interaction-prediction",
+  "hosting": "github_release",
+  "github_repo": "Tencent-Hunyuan/HyBioBench",
+  "release_tag": "data-v1.0",
+  "full_data_size": "20.0 MB data + 2.64 GB model weights",
+  "data_license": "CC-BY-4.0 (UniProt, IntAct, STRING); MIT (BioGRID, ESM-2 weights); MMseqs2 release 17-b804f (MIT) is fetched at Docker build time",
+  "source_urls": [
+    "https://www.uniprot.org/",
+    "https://downloads.thebiogrid.org/BioGRID",
+    "https://www.ebi.ac.uk/intact/download",
+    "https://string-db.org/cgi/download",
+    "https://huggingface.co/biohub/esm2_t33_650M_UR50D",
+    "https://huggingface.co/biohub/esm2_t6_8M_UR50D"
+  ],
+  "files": [
+    {
+      "local_path": "environment/data/unlabeled_pairs.tsv",
+      "size_bytes": 20049500,
+      "sha256": "c04baf532c7531c36ea81a2f1f7791a4e6cacdf9249f11c9791491862482b509",
+      "parts": [
+        {
+          "asset": "protein-protein-interaction-prediction__unlabeled_pairs.tsv",
+          "size_bytes": 20049500,
+          "sha256": "c04baf532c7531c36ea81a2f1f7791a4e6cacdf9249f11c9791491862482b509"
+        }
+      ]
+    },
+    {
+      "local_path": "environment/models/esm2_t33_650M_UR50D/model.safetensors",
+      "direct_url": "https://huggingface.co/biohub/esm2_t33_650M_UR50D/resolve/main/model.safetensors",
+      "size_bytes": 2609506392,
+      "sha256": "a08adabb949fa67ad3c14b509d04fd60368b35007b0095e3358f81200c4f4db0"
+    },
+    {
+      "local_path": "environment/models/esm2_t6_8M_UR50D/model.safetensors",
+      "direct_url": "https://huggingface.co/biohub/esm2_t6_8M_UR50D/resolve/main/model.safetensors",
+      "size_bytes": 31384292,
+      "sha256": "24c5fa474c48f3b754b86efe752d5f189d2bcd88190fa2270fc92b2ef3034189"
+    }
+  ],
+  "note": "Complete SHA-256 manifest for GitHub Releases (Tencent-Hunyuan/HyBioBench tag data-v1.0)."
+}

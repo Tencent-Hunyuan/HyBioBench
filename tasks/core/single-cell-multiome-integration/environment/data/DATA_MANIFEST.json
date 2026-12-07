@@ -1,0 +1,16 @@
+{
+  "task": "single-cell-multiome-integration",
+  "hosting": "build_script",
+  "github_repo": "",
+  "release_tag": "",
+  "full_data_size": "83.2 MB",
+  "data_license": "NCBI GEO GSE282266 (GEO disclaimer: NCBI places no restrictions, submitters may hold rights); associated article CC-BY-NC-ND-4.0; JASPAR CC-BY-4.0; UCSC hg38 sequence (GRCh38 assembly redistributed by UCSC; NCBI places no restrictions on GenBank data); ENCODE Blacklist v2 (GPL-3.0, Boyle-Lab/Blacklist)",
+  "source_urls": [
+    "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE282266",
+    "https://jaspar.elixir.no/download/data/2024/CORE/JASPAR2024_CORE_vertebrates_non-redundant_pfms_jaspar.txt",
+    "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/",
+    "https://github.com/Boyle-Lab/Blacklist"
+  ],
+  "files": [],
+  "note": "Source-built dataset: raw files are not hosted in Git or GitHub Releases; run the local build script."
+}

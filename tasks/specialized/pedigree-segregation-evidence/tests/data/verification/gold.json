@@ -1,0 +1,812 @@
+{
+  "schema_version": "1.0",
+  "profile": "pedigree-segregation-v0",
+  "cases": [
+    {
+      "case_id": "case-a0b2370aefe2dd29",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Strong"
+        }
+      },
+      "paper_file": "paper-78551887b7c63208.pdf",
+      "pages": 12,
+      "leakage_group": "group-37f300a1a2f4c582",
+      "score": false
+    },
+    {
+      "case_id": "case-de8e3d375743cc5e",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Strong"
+        }
+      },
+      "paper_file": "paper-ecf874220f95280a.pdf",
+      "pages": 11,
+      "leakage_group": "group-6f90aa96ee6f2c21",
+      "score": true
+    },
+    {
+      "case_id": "case-a5a6e592a8372710",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Strong"
+        }
+      },
+      "paper_file": "paper-a136cd8336a59038.pdf",
+      "pages": 11,
+      "leakage_group": "group-4da930bab7508549",
+      "score": false
+    },
+    {
+      "case_id": "case-63edf745ba4d66fc",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Strong"
+        }
+      },
+      "paper_file": "paper-a6bdd913a587b708.pdf",
+      "pages": 10,
+      "leakage_group": "group-821e62cf33a8be33",
+      "score": true
+    },
+    {
+      "case_id": "case-58b0f88a3dae6884",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      },
+      "paper_file": "paper-7e781afa98e5e4b8.pdf",
+      "pages": 13,
+      "leakage_group": "group-684f0c6346262887",
+      "score": false
+    },
+    {
+      "case_id": "case-03066ed0650518e9",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-ce7b576fab71e838.pdf",
+      "pages": 9,
+      "leakage_group": "group-497a03bbaa11e9c8",
+      "score": false
+    },
+    {
+      "case_id": "case-ce1b89a64b411078",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-546563c4e804c27a.pdf",
+      "pages": 13,
+      "leakage_group": "group-a9c3429778f77c92",
+      "score": false
+    },
+    {
+      "case_id": "case-c86733edec2bae59",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-16903e6068fb1fb4.pdf",
+      "pages": 10,
+      "leakage_group": "group-9e04ee3e38783767",
+      "score": false
+    },
+    {
+      "case_id": "case-994ae76954c66c02",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      },
+      "paper_file": "paper-a30a2fd79b920e45.pdf",
+      "pages": 13,
+      "leakage_group": "group-dcd4f144b5d4a4da",
+      "score": false
+    },
+    {
+      "case_id": "case-50078c9858e49e5d",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      },
+      "paper_file": "paper-8f3c94a27a9ede5e.pdf",
+      "pages": 9,
+      "leakage_group": "group-0939f4821fd1fa91",
+      "score": true
+    },
+    {
+      "case_id": "case-9b0977010ddd7eec",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-86e62655006b3609.pdf",
+      "pages": 7,
+      "leakage_group": "group-2bc6e21a552f0151",
+      "score": false
+    },
+    {
+      "case_id": "case-89563bf96b1203d7",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      },
+      "paper_file": "paper-c1880af2475af8c0.pdf",
+      "pages": 15,
+      "leakage_group": "group-9a61ac791aede269",
+      "score": false
+    },
+    {
+      "case_id": "case-ade827e302d6d9f5",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-ac392421e4bf3a02.pdf",
+      "pages": 10,
+      "leakage_group": "group-52b60909d4a61ada",
+      "score": false
+    },
+    {
+      "case_id": "case-d7cffbcc3be4d467",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      },
+      "paper_file": "paper-b386bdcd99ff2842.pdf",
+      "pages": 8,
+      "leakage_group": "group-a595c7c822f96599",
+      "score": false
+    },
+    {
+      "case_id": "case-e19f057defb8c161",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Strong"
+        }
+      },
+      "paper_file": "paper-0c66414dd0044bd4.pdf",
+      "pages": 8,
+      "leakage_group": "group-ef27a0194a437d0e",
+      "score": true
+    },
+    {
+      "case_id": "case-7b3218e0f5970423",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      },
+      "paper_file": "paper-dc2686385a22c346.pdf",
+      "pages": 7,
+      "leakage_group": "group-e516f6c86708ef67",
+      "score": false
+    },
+    {
+      "case_id": "case-52fcb9f6823f9caf",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-594c003baffb2e65.pdf",
+      "pages": 6,
+      "leakage_group": "group-2928c184ae9ef5d4",
+      "score": false
+    },
+    {
+      "case_id": "case-6ef7798ccd83991c",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-e613f62274b803a1.pdf",
+      "pages": 16,
+      "leakage_group": "group-d2bb30c58cc4d075",
+      "score": false
+    },
+    {
+      "case_id": "case-4b158ef195d4aa6e",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-548c888095c3aabf.pdf",
+      "pages": 12,
+      "leakage_group": "group-e3df026489b47b2f",
+      "score": true
+    },
+    {
+      "case_id": "case-1866a4513f67a6d3",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      },
+      "paper_file": "paper-57107ccee573fdb4.pdf",
+      "pages": 19,
+      "leakage_group": "group-c39f8693d2a117cc",
+      "score": false
+    },
+    {
+      "case_id": "case-1248abd0b73248a8",
+      "expected": {
+        "BS4": {
+          "status": "met",
+          "strength": "Strong"
+        }
+      },
+      "paper_file": "paper-8fc2d8e2ece480c4.pdf",
+      "pages": 4,
+      "leakage_group": "group-329b07feeb908e85",
+      "score": false
+    },
+    {
+      "case_id": "case-9cee497a27d99a7c",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Strong"
+        }
+      },
+      "paper_file": "paper-1b536a4e4f6abcc1.pdf",
+      "pages": 7,
+      "leakage_group": "group-572e2609cbdef5a3",
+      "score": false
+    },
+    {
+      "case_id": "case-b4c795d701bc2d4e",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-d0d4cbb36af80f3a.pdf",
+      "pages": 9,
+      "leakage_group": "group-b8adc36daf38391c",
+      "score": true
+    },
+    {
+      "case_id": "case-5d735e49bce389ec",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      },
+      "paper_file": "paper-b815bed8e573dabe.pdf",
+      "pages": 13,
+      "leakage_group": "group-c85b0da31e941c91",
+      "score": false
+    },
+    {
+      "case_id": "case-49a17e8d6c5c9e5d",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      },
+      "paper_file": "paper-4f3a763736b7e28e.pdf",
+      "pages": 8,
+      "leakage_group": "group-87a05e920c47f819",
+      "score": false
+    },
+    {
+      "case_id": "case-539b214db7aa07b8",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-0a07954c1087d88e.pdf",
+      "pages": 11,
+      "leakage_group": "group-5e0e9574247696c6",
+      "score": true
+    },
+    {
+      "case_id": "case-0c6abbb2f86a8e8f",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      },
+      "paper_file": "paper-14e57b1776221db3.pdf",
+      "pages": 8,
+      "leakage_group": "group-2a04e18182b84fad",
+      "score": true
+    },
+    {
+      "case_id": "case-7b302b92cf3982a2",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-d374e5765b5b26d1.pdf",
+      "pages": 6,
+      "leakage_group": "group-eb69f2521f8dcfda",
+      "score": false
+    },
+    {
+      "case_id": "case-8396d9e6abd85943",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      },
+      "paper_file": "paper-9aca3b99d33cd3c5.pdf",
+      "pages": 7,
+      "leakage_group": "group-9ceb2be8aee0ea94",
+      "score": false
+    },
+    {
+      "case_id": "case-0d04300758df27ba",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Strong"
+        }
+      },
+      "paper_file": "paper-2d69cd9fdf709e8e.pdf",
+      "pages": 12,
+      "leakage_group": "group-4413090d458bb82d",
+      "score": false
+    },
+    {
+      "case_id": "case-2245358d58c9bbd6",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      },
+      "paper_file": "paper-669f803f173fff16.pdf",
+      "pages": 6,
+      "leakage_group": "group-7b896083308fa05d",
+      "score": true
+    },
+    {
+      "case_id": "case-0c030e58639eb466",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-02877fd09848c9ea.pdf",
+      "pages": 8,
+      "leakage_group": "group-f70ab0e21f481c6e",
+      "score": false
+    },
+    {
+      "case_id": "case-4c39c1f243af03f8",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-272d600c2374c3c1.pdf",
+      "pages": 10,
+      "leakage_group": "group-1d4715b1b3d4053f",
+      "score": false
+    },
+    {
+      "case_id": "case-99a7bdb5a103f881",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      },
+      "paper_file": "paper-9e9570b435105d3f.pdf",
+      "pages": 13,
+      "leakage_group": "group-6db80a03933bd04e",
+      "score": false
+    },
+    {
+      "case_id": "case-41be0d993f8ea188",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-06a2762eb982b7d5.pdf",
+      "pages": 4,
+      "leakage_group": "group-225aa65ac078229b",
+      "score": true
+    },
+    {
+      "case_id": "case-86a862972373c912",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-f3d34131e78939cd.pdf",
+      "pages": 5,
+      "leakage_group": "group-5728840ab1c26251",
+      "score": false
+    },
+    {
+      "case_id": "case-d5647f4ebf1f7802",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-cc8998344b6d0dff.pdf",
+      "pages": 17,
+      "leakage_group": "group-240e4aca6eb057b1",
+      "score": true
+    },
+    {
+      "case_id": "case-035b9ddf1a4d6c20",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      },
+      "paper_file": "paper-548c888095c3aabf.pdf",
+      "pages": 12,
+      "leakage_group": "group-e3df026489b47b2f",
+      "score": true
+    },
+    {
+      "case_id": "case-3e0cc5549515a3ae",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-ba63e1cafd235880.pdf",
+      "pages": 16,
+      "leakage_group": "group-a123573fd6918f0d",
+      "score": false
+    },
+    {
+      "case_id": "case-78610bd8eabc667f",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      },
+      "paper_file": "paper-16903e6068fb1fb4.pdf",
+      "pages": 10,
+      "leakage_group": "group-9e04ee3e38783767",
+      "score": false
+    },
+    {
+      "case_id": "case-b0deb7919d7f923e",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      },
+      "paper_file": "paper-c1880af2475af8c0.pdf",
+      "pages": 15,
+      "leakage_group": "group-9a61ac791aede269",
+      "score": false
+    },
+    {
+      "case_id": "case-614a58eb7544eebb",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-2387a6a7b0715df7.pdf",
+      "pages": 8,
+      "leakage_group": "group-6c09b25ad7d74656",
+      "score": true
+    },
+    {
+      "case_id": "case-5b088470841cdc2e",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-d62bfc12d217bb00.pdf",
+      "pages": 7,
+      "leakage_group": "group-bba5732a662e94b2",
+      "score": true
+    },
+    {
+      "case_id": "case-cd0f97e3585aa6ee",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      },
+      "paper_file": "paper-624ab271c971b7fc.pdf",
+      "pages": 11,
+      "leakage_group": "group-a5fbbb6fa9947c37",
+      "score": false
+    },
+    {
+      "case_id": "case-a2eb8dc4a0770541",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-c1880af2475af8c0.pdf",
+      "pages": 15,
+      "leakage_group": "group-9a61ac791aede269",
+      "score": false
+    },
+    {
+      "case_id": "case-6311862075542ebc",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-a351deaab8e31c0b.pdf",
+      "pages": 10,
+      "leakage_group": "group-80dece70562319eb",
+      "score": false
+    },
+    {
+      "case_id": "case-c6578d515f523eca",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-57107ccee573fdb4.pdf",
+      "pages": 19,
+      "leakage_group": "group-c39f8693d2a117cc",
+      "score": false
+    },
+    {
+      "case_id": "case-c8f33cafefda23b5",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Strong"
+        }
+      },
+      "paper_file": "paper-d62bfc12d217bb00.pdf",
+      "pages": 7,
+      "leakage_group": "group-bba5732a662e94b2",
+      "score": true
+    },
+    {
+      "case_id": "case-6ef570eec03cc855",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-af92f181c000471c.pdf",
+      "pages": 9,
+      "leakage_group": "group-3ec6bbe1416ab17e",
+      "score": false
+    },
+    {
+      "case_id": "case-d7c4292b2aebb8d3",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-441f0be365797546.pdf",
+      "pages": 8,
+      "leakage_group": "group-acfc73c0b2ec1a23",
+      "score": false
+    },
+    {
+      "case_id": "case-1f91deb9806a5cac",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-548c888095c3aabf.pdf",
+      "pages": 12,
+      "leakage_group": "group-e3df026489b47b2f",
+      "score": true
+    },
+    {
+      "case_id": "case-bbbf93e7962feee8",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Strong"
+        }
+      },
+      "paper_file": "paper-d62bfc12d217bb00.pdf",
+      "pages": 7,
+      "leakage_group": "group-bba5732a662e94b2",
+      "score": true
+    },
+    {
+      "case_id": "case-da4642620ab96783",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      },
+      "paper_file": "paper-c47a35da1322753b.pdf",
+      "pages": 11,
+      "leakage_group": "group-6b080cf85090fbc0",
+      "score": false
+    },
+    {
+      "case_id": "case-f5916d3653d9d598",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      },
+      "paper_file": "paper-cc8998344b6d0dff.pdf",
+      "pages": 17,
+      "leakage_group": "group-240e4aca6eb057b1",
+      "score": true
+    },
+    {
+      "case_id": "case-330d3da6db843c6c",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      },
+      "paper_file": "paper-88db34c3a2b878b8.pdf",
+      "pages": 8,
+      "leakage_group": "group-3af9bbad80a7e07e",
+      "score": false
+    },
+    {
+      "case_id": "case-4e0e13a637da02bf",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-d85a1ef1e3ee4aa0.pdf",
+      "pages": 11,
+      "leakage_group": "group-26678a1a975ca275",
+      "score": false
+    },
+    {
+      "case_id": "case-4e3b56408244cdab",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-06edc84cbbeb8390.pdf",
+      "pages": 35,
+      "leakage_group": "group-4374363b028e00c0",
+      "score": true
+    },
+    {
+      "case_id": "case-59c89ae7d45f6382",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Supporting"
+        }
+      },
+      "paper_file": "paper-a7e6d000e3eb6ef0.pdf",
+      "pages": 6,
+      "leakage_group": "group-3ba39d2d4f02729a",
+      "score": true
+    },
+    {
+      "case_id": "case-cdee2bbddfd8fcde",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Strong"
+        }
+      },
+      "paper_file": "paper-e4d6273b0762b8ef.pdf",
+      "pages": 8,
+      "leakage_group": "group-cf816a5b566aac4c",
+      "score": false
+    },
+    {
+      "case_id": "case-f5647fe5cdb12992",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Moderate"
+        }
+      },
+      "paper_file": "paper-9af9e797e054ef04.pdf",
+      "pages": 9,
+      "leakage_group": "group-eca8463f65a21cba",
+      "score": true
+    },
+    {
+      "case_id": "case-fa36f5d6bd841b65",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Strong"
+        }
+      },
+      "paper_file": "paper-4a3588c9fc072da2.pdf",
+      "pages": 9,
+      "leakage_group": "group-00f6a29f241a2603",
+      "score": false
+    },
+    {
+      "case_id": "case-9a34d33971a009ee",
+      "expected": {
+        "PP1": {
+          "status": "met",
+          "strength": "Strong"
+        }
+      },
+      "paper_file": "paper-be497ba7c781adee.pdf",
+      "pages": 9,
+      "leakage_group": "group-7dbf2010d4092273",
+      "score": false
+    }
+  ]
+}

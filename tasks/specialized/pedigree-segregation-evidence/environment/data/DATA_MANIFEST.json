@@ -1,0 +1,13 @@
+{
+  "task": "pedigree-segregation-evidence",
+  "hosting": "build_script",
+  "github_repo": "",
+  "release_tag": "",
+  "full_data_size": "125 MB",
+  "data_license": "CC0-1.0 (ClinGen labels); the 60 source PDFs remain under their per-article terms (see papers_sources.tsv)",
+  "source_urls": [
+    "https://erepo.clinicalgenome.org/evrepo/"
+  ],
+  "files": [],
+  "note": "Source-built dataset: raw files are not hosted in Git or GitHub Releases; run the local build script."
+}

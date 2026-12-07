@@ -1,0 +1,26 @@
+{
+  "task": "coupled_bgc_locus_inference",
+  "records": {
+    "train": 194,
+    "dev": 65,
+    "test": 65
+  },
+  "classes": [
+    "Alkaloid",
+    "NRP",
+    "Other",
+    "Polyketide",
+    "RiPP",
+    "Saccharide",
+    "Terpene"
+  ],
+  "coordinates": "gene-index half-open; domain amino-acid coordinates one-based inclusive",
+  "source": "MIBiG 4.0 JSON paired with MIBiG 3.1 antiSMASH GenBank records",
+  "split_note": "protein-homology component holdout; no component crosses splits",
+  "split_records": {
+    "train": 194,
+    "dev": 65,
+    "test": 65
+  },
+  "test_contract": "test exposes loci.tsv and genes.tsv only; domains.tsv is withheld as an upstream prediction target"
+}

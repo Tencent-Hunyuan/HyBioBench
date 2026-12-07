@@ -1,0 +1,57 @@
+{
+  "endpoints": {
+    "ames": {
+      "baseline_definition": "expected accuracy of a random ranking on valid cross-label pairs",
+      "baseline_metric": 0.5,
+      "direction": "higher",
+      "metric": "pairwise_accuracy",
+      "ranking_direction": "positive_probability_descending",
+      "task_type": "classification",
+      "test_rows": 1457
+    },
+    "bbb_martins": {
+      "baseline_definition": "expected accuracy of a random ranking on valid cross-label pairs",
+      "baseline_metric": 0.5,
+      "direction": "higher",
+      "metric": "pairwise_accuracy",
+      "ranking_direction": "positive_probability_descending",
+      "task_type": "classification",
+      "test_rows": 406
+    },
+    "clearance_microsome_az": {
+      "baseline_definition": "expected accuracy of a random ranking on unequal-target pairs",
+      "baseline_metric": 0.5,
+      "direction": "higher",
+      "metric": "pairwise_accuracy",
+      "ranking_direction": "higher_target_first",
+      "task_type": "regression",
+      "test_rows": 221
+    },
+    "cyp2c9_veith": {
+      "baseline_definition": "expected accuracy of a random ranking on valid cross-label pairs",
+      "baseline_metric": 0.5,
+      "direction": "higher",
+      "metric": "pairwise_accuracy",
+      "ranking_direction": "positive_probability_descending",
+      "task_type": "classification",
+      "test_rows": 2419
+    },
+    "solubility_aqsoldb": {
+      "baseline_definition": "expected accuracy of a random ranking on unequal-target pairs",
+      "baseline_metric": 0.5,
+      "direction": "higher",
+      "metric": "pairwise_accuracy",
+      "ranking_direction": "lower_target_first",
+      "task_type": "regression",
+      "test_rows": 1997
+    }
+  },
+  "score_name": "macro_pairwise_accuracy",
+  "aggregation": "unweighted mean of five endpoint accuracies; each endpoint pools correct and valid pairs across batches",
+  "normalization": "none; random-ranking baseline is diagnostic only",
+  "score_range": {"min": 0.0, "max": 1.0},
+  "pass_gate": null,
+  "release_status": "draft_unfrozen",
+  "schema_version": "1.1",
+  "seeds": [1729]
+}
