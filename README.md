@@ -81,9 +81,22 @@ All 19 tasks span five core life science domains and diverse modalities—includ
 
 This repository ships **17 open-reproducible Harbor tasks** under `tasks/core/` (all 13 End-to-End Research tasks) and `tasks/specialized/` (4 Specialized tasks), together with their Dockerfiles, reference implementations (`solution/`), and verifiers (`tests/`). Two additional Specialized-track clinical tasks reported in the technical blog—*Chest X-Ray Interpretation* and *Clinical Genetic Counseling*—are retained for internal evaluation only due to third-party data access and licensing restrictions.
 
-Dockerfiles do not download datasets during image builds; prepare task data locally first according to its distribution tier (full table in [`DATA_LICENSES.md`](DATA_LICENSES.md)):
+Every task has the same layout, so the same four steps run any of them:
 
-1. **Direct in Git (4 tasks):** `bgc-identification`, `epitope-prediction`, `protein-combinatorial-epistasis-dms`, and `pgx-enzyme-vus-dms` include compact open-licensed inputs directly under `environment/`.
+```
+tasks/<track>/<task-id>/
+├── task.toml          # resources, network policy, artifact paths, pass thresholds
+├── instruction.md     # the task specification handed to the agent verbatim
+├── environment/       # agent container: Dockerfile + public input data
+├── solution/          # expert reference implementation, entry point solve.sh
+└── tests/             # verifier container: Dockerfile + grading, entry point test.sh
+```
+
+### Step 1 — Prepare the data
+
+Dockerfiles never download datasets during image builds, so data comes first. Which route a task takes depends on its license (full table in [`DATA_LICENSES.md`](DATA_LICENSES.md)):
+
+1. **Direct in Git (4 tasks):** `bgc-identification`, `epitope-prediction`, `protein-combinatorial-epistasis-dms`, and `pgx-enzyme-vus-dms` include compact open-licensed inputs directly under `environment/`. Nothing to do.
 2. **GitHub Releases (`data-v1.0`, 4 tasks):** Large datasets (`genome-amr-prediction`, `protein-protein-interaction-prediction`, `protein-complex-quality-estimation`, `protein-complex-quality-msa`) are fetched and SHA-256 verified with Python's standard library:
 
 ```bash
@@ -92,6 +105,47 @@ python3 scripts/fetch_data.py --task genome-amr-prediction
 ```
 
 3. **Local Build Scripts (9 tasks):** Datasets with non-commercial terms, redistribution restrictions, or no upstream license file are not hosted in Git or GitHub Releases. Run each task's local script (`prepare_data.py` or `prepare_papers.py`) to download directly from the original data source or process user-obtained files (see each task's `README.md` and `DATA_LICENSE.md`).
+
+### Step 2 — Build the agent and verifier images
+
+The two images are deliberately separate: the verifier holds the hidden ground truth and the agent never sees it.
+
+```bash
+cd tasks/core/epitope-prediction
+docker build -t hybiobench/epitope-prediction:env environment/
+docker build -t hybiobench/epitope-prediction:verifier tests/
+```
+
+Add `--build-arg PIP_INDEX_URL=<mirror-url>` to build through a PyPI mirror.
+
+### Step 3 — Run an agent, or reproduce the reference solution
+
+Give your agent `instruction.md` as its prompt inside the `:env` container, with the CPU, memory, GPU, and network policy declared in `task.toml`. The agent must write the files listed under `artifacts` in `task.toml`; those paths differ per task (`/app/output`, `/app/submission`, `/app/results`, `/root/results`).
+
+To reproduce the expert reference instead of running an agent:
+
+```bash
+mkdir -p /tmp/hbb/output
+docker run --rm --network=none \
+  -v "$PWD/solution:/solution:ro" \
+  -v /tmp/hbb/output:/app/output \
+  hybiobench/epitope-prediction:env bash /solution/solve.sh
+```
+
+### Step 4 — Grade the run
+
+The verifier reads only the artifacts and writes `reward.json` to `/logs/verifier/`:
+
+```bash
+docker run --rm --network=none \
+  -v /tmp/hbb/output:/app/output:ro \
+  -v /tmp/hbb/logs:/logs \
+  hybiobench/epitope-prediction:verifier bash /tests/test.sh
+
+cat /tmp/hbb/logs/verifier/reward.json
+```
+
+`reward.json` carries the primary metric plus one `pass_*` flag per gate, and `passed` is 1 only when every gate is met. For this task the reference scores `benchmark_score` 0.5172 +/- 0.0107 against a 0.4238 threshold; each task's own gates are listed in its `README.md` and `tests/thresholds.json`. An invalid submission is graded as a scored zero rather than a verifier error, so a missing or malformed output still produces a `reward.json`.
 
 ---
 
